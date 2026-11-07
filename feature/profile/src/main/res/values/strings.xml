@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_profile_title">Profile</string>
+    <string name="feature_profile_completion">Profile %1$d%% complete</string>
+    <string name="feature_profile_next_step">Next: %1$s</string>
+    <string name="feature_profile_name_placeholder">Add your name</string>
+    <string name="feature_profile_edit_personal">Edit personal details</string>
+    <string name="feature_profile_not_added">Not added</string>
+    <string name="feature_profile_delete_entry">Delete entry</string>
+    <string name="feature_profile_save_failed">Couldn\'t save your changes. Please try again.</string>
+
+    <!-- Completion hints -->
+    <string name="feature_profile_hint_name">add your name</string>
+    <string name="feature_profile_hint_headline">add a headline, e.g. your current role</string>
+    <string name="feature_profile_hint_contact">add an email or phone number</string>
+    <string name="feature_profile_hint_location">add your location</string>
+    <string name="feature_profile_hint_summary">write a professional summary</string>
+    <string name="feature_profile_hint_experience">add your work experience</string>
+    <string name="feature_profile_hint_education">add your education</string>
+    <string name="feature_profile_hint_skills">list at least 3 skills</string>
+    <string name="feature_profile_hint_positions">add the positions you\'re targeting</string>
+    <string name="feature_profile_hint_goals">describe your career goals</string>
+
+    <!-- Sections -->
+    <string name="feature_profile_contact_title">Contact</string>
+    <string name="feature_profile_summary_title">Professional summary</string>
+    <string name="feature_profile_summary_empty">Two or three sentences on who you are, what you\'re great at and what you\'re looking for.</string>
+    <string name="feature_profile_summary_placeholder">e.g. Android developer with 5 years of experience building fintech apps…</string>
+    <string name="feature_profile_experience_title">Work experience</string>
+    <string name="feature_profile_experience_empty">Add the roles you\'ve held. The AI uses them to match you with jobs.</string>
+    <string name="feature_profile_education_title">Education</string>
+    <string name="feature_profile_education_empty">Add degrees, bootcamps or other formal training.</string>
+    <string name="feature_profile_skills_title">Skills</string>
+    <string name="feature_profile_skills_empty">List the technologies and strengths you want employers to see.</string>
+    <string name="feature_profile_positions_title">Preferred positions</string>
+    <string name="feature_profile_positions_empty">Which roles are you aiming for next?</string>
+    <string name="feature_profile_goals_title">Career goals</string>
+    <string name="feature_profile_goals_empty">Where do you want to be in two to three years?</string>
+    <string name="feature_profile_goals_placeholder">e.g. Lead a mobile platform team and own the architecture of a large app.</string>
+
+    <!-- Editors -->
+    <string name="feature_profile_editor_personal">Personal details</string>
+    <string name="feature_profile_editor_add_experience">Add experience</string>
+    <string name="feature_profile_editor_edit_experience">Edit experience</string>
+    <string name="feature_profile_editor_add_education">Add education</string>
+    <string name="feature_profile_editor_edit_education">Edit education</string>
+    <string name="feature_profile_editor_add_skill">Add skill</string>
+    <string name="feature_profile_editor_add_position">Add preferred position</string>
+    <string name="feature_profile_field_name">Full name *</string>
+    <string name="feature_profile_field_headline">Headline</string>
+    <string name="feature_profile_field_headline_placeholder">e.g. Senior Android Developer</string>
+    <string name="feature_profile_field_email">Email</string>
+    <string name="feature_profile_field_phone">Phone</string>
+    <string name="feature_profile_field_location">Location</string>
+    <string name="feature_profile_field_position">Position *</string>
+    <string name="feature_profile_field_position_placeholder">e.g. Senior Android Engineer</string>
+
+    <!-- Settings -->
+    <string name="feature_profile_appearance_title">Appearance</string>
+    <string name="feature_profile_theme_system">System</string>
+    <string name="feature_profile_theme_light">Light</string>
+    <string name="feature_profile_theme_dark">Dark</string>
+
+    <string name="feature_profile_language_title">Language</string>
+    <string name="feature_profile_language_system">Device</string>
+    <string name="feature_profile_language_english" translatable="false">English</string>
+    <string name="feature_profile_language_turkish" translatable="false">Türkçe</string>
+    <string name="feature_profile_language_hint">Device follows your phone\'s language. You can also change it in system settings.</string>
+    <string name="feature_profile_language_device_only">The app uses your device language. Choosing a language for this app needs Android 13 or later.</string>
+
+    <string name="feature_profile_data_title">Your data</string>
+    <string name="feature_profile_demo_mode_title">Demo mode</string>
+    <string name="feature_profile_demo_mode_message">Everything is stored on this device only. AI results are simulated, so no CV content leaves your device.</string>
+    <string name="feature_profile_delete_all_title">Delete all data</string>
+    <string name="feature_profile_delete_all_subtitle">Remove your profile, applications and the sample data, and start fresh</string>
+    <string name="feature_profile_delete_all_confirm_title">Delete all data?</string>
+    <string name="feature_profile_delete_all_confirm_message">Your profile, applications and everything else stored in the app will be permanently deleted. This can\'t be undone.</string>
+    <string name="feature_profile_reminders_title">Reminders</string>
+    <string name="feature_profile_reminders_switch">Daily reminders</string>
+    <string name="feature_profile_reminders_description">Interviews the day before, a nudge to follow up 10 days after applying, and your weekly practice goal. Checked every morning.</string>
+    <string name="feature_profile_reminders_permission_denied">Notifications are blocked. Allow them in system settings to get reminders.</string>
+    <string name="feature_profile_reminders_check_now">Check for reminders now</string>
+    <string name="feature_profile_backup_export_title">Export a backup</string>
+    <string name="feature_profile_backup_export_subtitle">Save your profile, CVs, matches, interviews, letters and applications to a file</string>
+    <string name="feature_profile_backup_restore_title">Restore from a backup</string>
+    <string name="feature_profile_backup_restore_subtitle">Replace everything in the app with a backup file</string>
+    <string name="feature_profile_backup_restore_confirm_title">Restore from a backup?</string>
+    <string name="feature_profile_backup_restore_confirm_message">Everything currently stored in the app is replaced by the backup. If the file can\'t be read, nothing changes.</string>
+    <string name="feature_profile_backup_restore_confirm">Choose a file</string>
+    <string name="feature_profile_backup_exported_title">Backup saved</string>
+    <plurals name="feature_profile_backup_exported_message">
+        <item quantity="one">%1$d item was saved. Keep the file somewhere safe; it contains your CVs and notes.</item>
+        <item quantity="other">%1$d items were saved. Keep the file somewhere safe; it contains your CVs and notes.</item>
+    </plurals>
+    <string name="feature_profile_backup_restored_title">Backup restored</string>
+    <plurals name="feature_profile_backup_restored_message">
+        <item quantity="one">%1$d item was restored.</item>
+        <item quantity="other">%1$d items were restored.</item>
+    </plurals>
+    <string name="feature_profile_backup_failed_title">Backup not completed</string>
+    <string name="feature_profile_backup_not_a_backup">This file isn\'t an AI Career Assistant backup.</string>
+    <string name="feature_profile_backup_too_new">This backup was made by a newer version of the app. Update the app and try again.</string>
+    <string name="feature_profile_backup_failed">The file couldn\'t be read or written. Nothing was changed.</string>
+    <string name="feature_profile_backup_ok">OK</string>
+</resources>

@@ -1,0 +1,17 @@
+{
+  "name": "career-assistant-ai-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local development proxy between the AI Career Assistant app and the Claude API. Holds the API key so the app never does.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.6.0"
+  }
+}

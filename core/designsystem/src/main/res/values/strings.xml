@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_back">Back</string>
+    <string name="core_designsystem_close">Close</string>
+    <string name="core_designsystem_cancel">Cancel</string>
+    <string name="core_designsystem_retry">Try again</string>
+    <string name="core_designsystem_loading">Loading</string>
+    <string name="core_designsystem_error_title">Something went wrong</string>
+    <string name="core_designsystem_error_generic">We couldn\'t load this content. Check your connection and try again.</string>
+    <string name="core_designsystem_coming_soon">Coming soon</string>
+    <string name="core_designsystem_ok">OK</string>
+    <string name="core_designsystem_save">Save</string>
+    <string name="core_designsystem_delete">Delete</string>
+    <string name="core_designsystem_edit">Edit</string>
+    <string name="core_designsystem_add">Add</string>
+    <string name="core_designsystem_discard">Discard</string>
+    <string name="core_designsystem_select_date">Select date</string>
+    <string name="core_designsystem_clear_date">Clear %1$s</string>
+    <string name="core_designsystem_clear_search">Clear search</string>
+
+
+    <string name="core_designsystem_score_excellent">Excellent</string>
+    <string name="core_designsystem_score_good">Good</string>
+    <string name="core_designsystem_score_fair">Fair</string>
+    <string name="core_designsystem_score_needs_work">Needs work</string>
+    <string name="core_designsystem_score_out_of">/100</string>
+    <string name="core_designsystem_score_content_description">Score %1$d out of 100, %2$s</string>
+</resources>

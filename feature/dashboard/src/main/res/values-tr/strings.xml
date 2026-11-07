@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_dashboard_greeting_morning">Günaydın,</string>
+    <string name="feature_dashboard_greeting_afternoon">İyi günler,</string>
+    <string name="feature_dashboard_greeting_evening">İyi akşamlar,</string>
+    <string name="feature_dashboard_welcome">Hoş geldin</string>
+    <string name="feature_dashboard_open_profile">Profili aç</string>
+
+    <!-- CV puanı kartı -->
+    <string name="feature_dashboard_cv_score_label">Yapay zekâ CV puanı</string>
+    <string name="feature_dashboard_cv_score_excellent">CV\'n çok iyi durumda. Deneyimin arttıkça onu güncel tut.</string>
+    <string name="feature_dashboard_cv_score_good">Sağlam bir temel. Birkaç hedefli iyileştirmeyle öne çıkabilir.</string>
+    <string name="feature_dashboard_cv_score_fair">Birkaç bölümün üzerinde çalışmak gerekiyor. Aşağıdaki odak alanıyla başla.</string>
+    <string name="feature_dashboard_cv_score_needs_work">Başvurmadan önce CV\'nin geliştirilmesi gerekiyor. İyileştirme planını takip et.</string>
+    <string name="feature_dashboard_cv_focus_area">Odak alanı: %1$s · %2$d</string>
+    <string name="feature_dashboard_improve_cv">CV\'yi geliştir</string>
+    <string name="feature_dashboard_cv_disclaimer">Yalnızca CV kalitesini yansıtır, işe alınma şansını değil.</string>
+    <string name="feature_dashboard_cv_analyzed_today">Bugün analiz edildi</string>
+    <plurals name="feature_dashboard_cv_analyzed_days_ago">
+        <item quantity="one">%d gün önce analiz edildi</item>
+        <item quantity="other">%d gün önce analiz edildi</item>
+    </plurals>
+    <string name="feature_dashboard_no_cv_title">Yapay zekâ CV puanını öğren</string>
+    <string name="feature_dashboard_no_cv_message">ATS uyumluluğu, anahtar kelimeler ve biçimlendirme açısından nasıl bir sonuç aldığını görmek için CV\'ni içe aktar.</string>
+    <string name="feature_dashboard_analyze_cv_cta">CV\'mi analiz et</string>
+
+    <!-- İstatistikler -->
+    <string name="feature_dashboard_stat_applications">Başvurular</string>
+    <string name="feature_dashboard_stat_in_progress">Devam eden</string>
+    <string name="feature_dashboard_stat_avg_interview">Ort. pratik</string>
+    <string name="feature_dashboard_stat_added_this_week">Bu hafta +%1$d</string>
+    <plurals name="feature_dashboard_stat_offers">
+        <item quantity="one">%d teklif</item>
+        <item quantity="other">%d teklif</item>
+    </plurals>
+    <plurals name="feature_dashboard_stat_sessions">
+        <item quantity="one">%d oturum</item>
+        <item quantity="other">%d oturum</item>
+    </plurals>
+    <string name="feature_dashboard_stat_no_value">–</string>
+
+    <!-- Hızlı işlemler -->
+    <string name="feature_dashboard_quick_actions">Hızlı işlemler</string>
+    <string name="feature_dashboard_action_analyze_cv">CV\'yi analiz et</string>
+    <string name="feature_dashboard_action_analyze_cv_subtitle">ATS, anahtar kelime ve biçimlendirme incelemesi</string>
+    <string name="feature_dashboard_action_match_job">İş ilanıyla eşleştir</string>
+    <string name="feature_dashboard_action_match_job_subtitle">CV\'ni bir iş ilanıyla karşılaştır</string>
+    <string name="feature_dashboard_action_interview">Mülakat pratiği yap</string>
+    <string name="feature_dashboard_action_interview_subtitle">Her seferinde bir soru, geri bildirimle</string>
+    <string name="feature_dashboard_action_cover_letter">Ön yazı</string>
+    <string name="feature_dashboard_action_cover_letter_subtitle">Pozisyona ve şirkete özel</string>
+
+    <!-- İş eşleşmeleri -->
+    <string name="feature_dashboard_recent_matches">Son iş eşleşmeleri</string>
+    <string name="feature_dashboard_see_all">Tümünü gör</string>
+    <string name="feature_dashboard_match_label">eşleşme</string>
+    <string name="feature_dashboard_no_matches">Henüz iş eşleşmesi yok. CV\'nin ne kadar uyduğunu görmek için bir ilan metni yapıştır.</string>
+
+    <!-- Öneriler -->
+    <string name="feature_dashboard_recommendations">Sonraki adımların</string>
+    <string name="feature_dashboard_recommendations_disclaimer">Son CV incelemene ve iş eşleşmene dayanır. Yapay zekâ önerileri hatalı olabilir; CV\'ni değiştirmeden önce bunları kontrol et.</string>
+
+    <!-- Mülakat ilerlemesi -->
+    <string name="feature_dashboard_interview_title">Mülakat pratiği</string>
+    <plurals name="feature_dashboard_interview_weekly_goal">
+        <item quantity="one">Bu hafta %1$d/%2$d oturum</item>
+        <item quantity="other">Bu hafta %1$d/%2$d oturum</item>
+    </plurals>
+    <string name="feature_dashboard_interview_recent_scores">Son oturum puanları</string>
+    <string name="feature_dashboard_interview_trend_description">Son mülakat pratiği puanları: %1$s</string>
+    <string name="feature_dashboard_percent">%%%1$d</string>
+    <plurals name="feature_dashboard_interview_summary">
+        <item quantity="one">%1$d oturum tamamlandı · ortalama %2$d</item>
+        <item quantity="other">%1$d oturum tamamlandı · ortalama %2$d</item>
+    </plurals>
+    <string name="feature_dashboard_interview_empty">İlerlemeni takip etmeye başlamak için bir deneme mülakatı yap.</string>
+    <string name="feature_dashboard_interview_cta">Şimdi pratik yap</string>
+
+    <!-- Başvuru süreci -->
+    <string name="feature_dashboard_pipeline_title">Başvuru süreci</string>
+    <string name="feature_dashboard_pipeline_description">Başvuru süreci: %1$s</string>
+    <string name="feature_dashboard_pipeline_empty">Henüz takip edilen başvuru yok.</string>
+
+    <!-- Profil -->
+    <string name="feature_dashboard_profile_completion">Profil %%%1$d tamamlandı</string>
+    <string name="feature_dashboard_headline_location">%1$s · %2$s</string>
+    <string name="feature_dashboard_profile_completion_hint">Eksiksiz bir profil, yapay zekânın her analizde seni daha iyi anlamasını sağlar.</string>
+    <string name="feature_dashboard_untitled_role">Başlıksız pozisyon</string>
+    <string name="feature_dashboard_unknown_company">Şirket belirtilmemiş</string>
+    <string name="feature_dashboard_job_at_company">%1$s (%2$s)</string>
+    <string name="feature_dashboard_rec_ai_cv">Yapay zekâ CV incelemenden</string>
+    <string name="feature_dashboard_rec_tailor">CV\'ni %1$s için uyarla</string>
+    <string name="feature_dashboard_rec_prepare">%1$s için hazırlan</string>
+</resources>

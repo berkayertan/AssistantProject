@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_back">Geri</string>
+    <string name="core_designsystem_close">Kapat</string>
+    <string name="core_designsystem_cancel">İptal</string>
+    <string name="core_designsystem_retry">Tekrar dene</string>
+    <string name="core_designsystem_loading">Yükleniyor</string>
+    <string name="core_designsystem_error_title">Bir sorun oluştu</string>
+    <string name="core_designsystem_error_generic">Bu içerik yüklenemedi. Bağlantını kontrol edip tekrar dene.</string>
+    <string name="core_designsystem_coming_soon">Çok yakında</string>
+    <string name="core_designsystem_ok">Tamam</string>
+    <string name="core_designsystem_save">Kaydet</string>
+    <string name="core_designsystem_delete">Sil</string>
+    <string name="core_designsystem_edit">Düzenle</string>
+    <string name="core_designsystem_add">Ekle</string>
+    <string name="core_designsystem_discard">Vazgeç</string>
+    <string name="core_designsystem_select_date">Tarih seç</string>
+    <string name="core_designsystem_clear_date">%1$s alanını temizle</string>
+    <string name="core_designsystem_clear_search">Aramayı temizle</string>
+
+
+    <string name="core_designsystem_score_excellent">Mükemmel</string>
+    <string name="core_designsystem_score_good">İyi</string>
+    <string name="core_designsystem_score_fair">Orta</string>
+    <string name="core_designsystem_score_needs_work">Geliştirilmeli</string>
+    <string name="core_designsystem_score_out_of">/100</string>
+    <string name="core_designsystem_score_content_description">Puan: 100 üzerinden %1$d, %2$s</string>
+</resources>

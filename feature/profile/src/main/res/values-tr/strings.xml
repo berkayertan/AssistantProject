@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_profile_title">Profil</string>
+    <string name="feature_profile_completion">Profil %%%1$d tamamlandı</string>
+    <string name="feature_profile_next_step">Sıradaki adım: %1$s</string>
+    <string name="feature_profile_name_placeholder">Adını ekle</string>
+    <string name="feature_profile_edit_personal">Kişisel bilgileri düzenle</string>
+    <string name="feature_profile_not_added">Eklenmedi</string>
+    <string name="feature_profile_delete_entry">Kaydı sil</string>
+    <string name="feature_profile_save_failed">Değişikliklerin kaydedilemedi. Lütfen tekrar dene.</string>
+
+    <!-- Tamamlama ipuçları -->
+    <string name="feature_profile_hint_name">adını ekle</string>
+    <string name="feature_profile_hint_headline">bir unvan ekle, ör. mevcut pozisyonun</string>
+    <string name="feature_profile_hint_contact">bir e-posta veya telefon numarası ekle</string>
+    <string name="feature_profile_hint_location">konumunu ekle</string>
+    <string name="feature_profile_hint_summary">profesyonel bir özet yaz</string>
+    <string name="feature_profile_hint_experience">iş deneyimini ekle</string>
+    <string name="feature_profile_hint_education">eğitim bilgilerini ekle</string>
+    <string name="feature_profile_hint_skills">en az 3 beceri listele</string>
+    <string name="feature_profile_hint_positions">hedeflediğin pozisyonları ekle</string>
+    <string name="feature_profile_hint_goals">kariyer hedeflerini anlat</string>
+
+    <!-- Bölümler -->
+    <string name="feature_profile_contact_title">İletişim</string>
+    <string name="feature_profile_summary_title">Profesyonel özet</string>
+    <string name="feature_profile_summary_empty">Kim olduğunu, en iyi olduğun konuları ve ne aradığını anlatan iki üç cümle.</string>
+    <string name="feature_profile_summary_placeholder">ör. Fintech uygulamaları geliştirmede 5 yıllık deneyime sahip Android geliştirici…</string>
+    <string name="feature_profile_experience_title">İş deneyimi</string>
+    <string name="feature_profile_experience_empty">Çalıştığın pozisyonları ekle. Yapay zekâ bunları seni işlerle eşleştirmek için kullanır.</string>
+    <string name="feature_profile_education_title">Eğitim</string>
+    <string name="feature_profile_education_empty">Diplomalarını, bootcamp\'leri veya diğer resmi eğitimlerini ekle.</string>
+    <string name="feature_profile_skills_title">Beceriler</string>
+    <string name="feature_profile_skills_empty">İşverenlerin görmesini istediğin teknolojileri ve güçlü yönlerini listele.</string>
+    <string name="feature_profile_positions_title">Tercih edilen pozisyonlar</string>
+    <string name="feature_profile_positions_empty">Bir sonraki adımda hangi pozisyonları hedefliyorsun?</string>
+    <string name="feature_profile_goals_title">Kariyer hedefleri</string>
+    <string name="feature_profile_goals_empty">İki üç yıl içinde nerede olmak istiyorsun?</string>
+    <string name="feature_profile_goals_placeholder">ör. Bir mobil platform ekibine liderlik etmek ve büyük bir uygulamanın mimarisinden sorumlu olmak.</string>
+
+    <!-- Düzenleyiciler -->
+    <string name="feature_profile_editor_personal">Kişisel bilgiler</string>
+    <string name="feature_profile_editor_add_experience">Deneyim ekle</string>
+    <string name="feature_profile_editor_edit_experience">Deneyimi düzenle</string>
+    <string name="feature_profile_editor_add_education">Eğitim ekle</string>
+    <string name="feature_profile_editor_edit_education">Eğitimi düzenle</string>
+    <string name="feature_profile_editor_add_skill">Beceri ekle</string>
+    <string name="feature_profile_editor_add_position">Tercih edilen pozisyon ekle</string>
+    <string name="feature_profile_field_name">Ad soyad *</string>
+    <string name="feature_profile_field_headline">Unvan</string>
+    <string name="feature_profile_field_headline_placeholder">ör. Senior Android Developer</string>
+    <string name="feature_profile_field_email">E-posta</string>
+    <string name="feature_profile_field_phone">Telefon</string>
+    <string name="feature_profile_field_location">Konum</string>
+    <string name="feature_profile_field_position">Pozisyon *</string>
+    <string name="feature_profile_field_position_placeholder">ör. Senior Android Engineer</string>
+
+    <!-- Ayarlar -->
+    <string name="feature_profile_appearance_title">Görünüm</string>
+    <string name="feature_profile_theme_system">Sistem</string>
+    <string name="feature_profile_theme_light">Açık</string>
+    <string name="feature_profile_theme_dark">Koyu</string>
+
+    <string name="feature_profile_language_title">Dil</string>
+    <string name="feature_profile_language_system">Cihaz</string>
+    <string name="feature_profile_language_hint">Cihaz seçeneği telefonunun dilini kullanır. Dili sistem ayarlarından da değiştirebilirsin.</string>
+    <string name="feature_profile_language_device_only">Uygulama cihazının dilini kullanır. Bu uygulama için ayrı dil seçmek Android 13 veya üstünü gerektirir.</string>
+
+    <string name="feature_profile_data_title">Verilerin</string>
+    <string name="feature_profile_demo_mode_title">Demo modu</string>
+    <string name="feature_profile_demo_mode_message">Her şey yalnızca bu cihazda saklanır. Yapay zekâ sonuçları simüle edildiği için CV içeriğin cihazından çıkmaz.</string>
+    <string name="feature_profile_delete_all_title">Tüm verileri sil</string>
+    <string name="feature_profile_delete_all_subtitle">Profilini, başvurularını ve örnek verileri kaldır ve sıfırdan başla</string>
+    <string name="feature_profile_delete_all_confirm_title">Tüm veriler silinsin mi?</string>
+    <string name="feature_profile_delete_all_confirm_message">Profilin, başvuruların ve uygulamada saklanan diğer her şey kalıcı olarak silinecek. Bu işlem geri alınamaz.</string>
+    <string name="feature_profile_reminders_title">Hatırlatıcılar</string>
+    <string name="feature_profile_reminders_switch">Günlük hatırlatıcılar</string>
+    <string name="feature_profile_reminders_description">Mülakatlardan bir gün önce, başvurudan 10 gün sonra takip için ve haftalık pratik hedefin için hatırlatma. Her sabah kontrol edilir.</string>
+    <string name="feature_profile_reminders_permission_denied">Bildirimler engelli. Hatırlatma almak için sistem ayarlarından izin ver.</string>
+    <string name="feature_profile_reminders_check_now">Hatırlatıcıları şimdi kontrol et</string>
+    <string name="feature_profile_backup_export_title">Yedeği dışa aktar</string>
+    <string name="feature_profile_backup_export_subtitle">Profilini, CV\'lerini, eşleşmelerini, mülakatlarını, ön yazılarını ve başvurularını bir dosyaya kaydet</string>
+    <string name="feature_profile_backup_restore_title">Yedekten geri yükle</string>
+    <string name="feature_profile_backup_restore_subtitle">Uygulamadaki her şeyi bir yedek dosyasıyla değiştir</string>
+    <string name="feature_profile_backup_restore_confirm_title">Yedekten geri yüklensin mi?</string>
+    <string name="feature_profile_backup_restore_confirm_message">Uygulamada şu an kayıtlı her şey yedektekilerle değiştirilir. Dosya okunamazsa hiçbir şey değişmez.</string>
+    <string name="feature_profile_backup_restore_confirm">Dosya seç</string>
+    <string name="feature_profile_backup_exported_title">Yedek kaydedildi</string>
+    <plurals name="feature_profile_backup_exported_message">
+        <item quantity="one">%1$d öğe kaydedildi. Dosyayı güvenli bir yerde sakla; CV\'lerini ve notlarını içerir.</item>
+        <item quantity="other">%1$d öğe kaydedildi. Dosyayı güvenli bir yerde sakla; CV\'lerini ve notlarını içerir.</item>
+    </plurals>
+    <string name="feature_profile_backup_restored_title">Yedek geri yüklendi</string>
+    <plurals name="feature_profile_backup_restored_message">
+        <item quantity="one">%1$d öğe geri yüklendi.</item>
+        <item quantity="other">%1$d öğe geri yüklendi.</item>
+    </plurals>
+    <string name="feature_profile_backup_failed_title">Yedekleme tamamlanmadı</string>
+    <string name="feature_profile_backup_not_a_backup">Bu dosya bir AI Career Assistant yedeği değil.</string>
+    <string name="feature_profile_backup_too_new">Bu yedek uygulamanın daha yeni bir sürümüyle oluşturulmuş. Uygulamayı güncelleyip tekrar dene.</string>
+    <string name="feature_profile_backup_failed">Dosya okunamadı veya yazılamadı. Hiçbir şey değiştirilmedi.</string>
+    <string name="feature_profile_backup_ok">Tamam</string>
+</resources>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_applications_title">Başvurular</string>
+    <string name="feature_applications_empty_title">Henüz takip edilen başvuru yok</string>
+    <string name="feature_applications_empty_message">İlk ilgiden teklife kadar her pozisyonu takip et: başvuru ve mülakat tarihleri, notlar ve tüm süreç için istatistikler.</string>
+    <string name="feature_applications_add_first">İlk başvurunu ekle</string>
+    <string name="feature_applications_add">Başvuru ekle</string>
+
+    <!-- Liste -->
+    <string name="feature_applications_pipeline_title">Başvuru süreci</string>
+    <plurals name="feature_applications_added_this_week">
+        <item quantity="one">Bu hafta %1$d eklendi</item>
+        <item quantity="other">Bu hafta %1$d eklendi</item>
+    </plurals>
+    <string name="feature_applications_metric_total">Toplam</string>
+    <string name="feature_applications_metric_in_progress">Devam eden</string>
+    <string name="feature_applications_metric_interviews">Mülakatlar</string>
+    <string name="feature_applications_metric_offers">Teklifler</string>
+    <string name="feature_applications_next_interview">Sıradaki mülakat</string>
+    <string name="feature_applications_search">Şirket, pozisyon veya notlarda ara</string>
+    <string name="feature_applications_filter_all">Tümü</string>
+    <string name="feature_applications_no_results_title">Eşleşen başvuru yok</string>
+    <string name="feature_applications_no_results_message">Farklı bir arama terimi veya durum filtresi dene.</string>
+    <string name="feature_applications_clear_filters">Filtreleri temizle</string>
+    <string name="feature_applications_applied_on">Başvuru: %1$s</string>
+    <string name="feature_applications_interview_today">Mülakat bugün</string>
+    <string name="feature_applications_interview_tomorrow">Mülakat yarın</string>
+    <plurals name="feature_applications_interview_in_days">
+        <item quantity="one">Mülakata %1$d gün var</item>
+        <item quantity="other">Mülakata %1$d gün var</item>
+    </plurals>
+    <string name="feature_applications_interviewed_on">Mülakat yapıldı: %1$s</string>
+    <string name="feature_applications_timing_today">Bugün</string>
+    <string name="feature_applications_timing_tomorrow">Yarın</string>
+    <plurals name="feature_applications_timing_in_days">
+        <item quantity="one">%1$d gün sonra</item>
+        <item quantity="other">%1$d gün sonra</item>
+    </plurals>
+
+    <!-- Düzenleyici -->
+    <string name="feature_applications_editor_add_title">Yeni başvuru</string>
+    <string name="feature_applications_editor_edit_title">Başvuruyu düzenle</string>
+    <string name="feature_applications_field_company">Şirket *</string>
+    <string name="feature_applications_field_position">Pozisyon *</string>
+    <string name="feature_applications_field_location">Konum</string>
+    <string name="feature_applications_field_url">İş ilanı bağlantısı</string>
+    <string name="feature_applications_field_status">Durum</string>
+    <string name="feature_applications_field_applied_date">Başvuru tarihi</string>
+    <string name="feature_applications_field_interview_date">Mülakat tarihi</string>
+    <string name="feature_applications_field_notes">Notlar</string>
+    <string name="feature_applications_field_notes_placeholder">İletişim kişileri, maaş aralığı, sonraki adımlar…</string>
+    <string name="feature_applications_delete">Başvuruyu sil</string>
+    <string name="feature_applications_delete_title">Bu başvuru silinsin mi?</string>
+    <string name="feature_applications_delete_message">Tarihleri ve notları kaldırılacak. Bu işlem geri alınamaz.</string>
+    <string name="feature_applications_discard_title">Değişikliklerden vazgeçilsin mi?</string>
+    <string name="feature_applications_discard_message">Bu başvuruda yaptığın değişiklikler kaydedilmedi.</string>
+    <string name="feature_applications_save_failed">Başvuru kaydedilemedi. Lütfen tekrar dene.</string>
+    <string name="feature_applications_delete_failed">Başvuru silinemedi. Lütfen tekrar dene.</string>
+    <string name="feature_applications_not_found_title">Başvuru bulunamadı</string>
+    <string name="feature_applications_not_found_message">Silinmiş olabilir.</string>
+</resources>

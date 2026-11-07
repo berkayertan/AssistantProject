@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher artwork on a gradient disc, scaled to sit inside the splash icon mask. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M54,20a34,34 0,1 1,0 68a34,34 0,1 1,0 -68z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="88"
+                android:endY="88"
+                android:startX="20"
+                android:startY="20"
+                android:type="linear">
+                <item android:color="#FF4353D6" android:offset="0" />
+                <item android:color="#FF6C47D9" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.62" android:scaleY="0.62">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M41,30H61A5,5 0,0 1,66 35V73A5,5 0,0 1,61 78H41A5,5 0,0 1,36 73V35A5,5 0,0 1,41 30Z" />
+        <path android:fillColor="#FF4353D6" android:pathData="M42,44h16v3.2h-16z M42,52h18v3.2h-18z M42,60h12v3.2h-12z" />
+        <path android:fillColor="#FFFFB77C" android:pathData="M68,22Q69.6,32.4 80,34Q69.6,35.6 68,46Q66.4,35.6 56,34Q66.4,32.4 68,22Z" />
+    </group>
+</vector>

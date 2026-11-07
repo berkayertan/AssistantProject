@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_interview_title">Interview practice</string>
+
+    <!-- Tracks and levels -->
+    <string name="feature_interview_type_android">Android</string>
+    <string name="feature_interview_type_kotlin">Kotlin</string>
+    <string name="feature_interview_type_java">Java</string>
+    <string name="feature_interview_type_general">Software engineering</string>
+    <string name="feature_interview_type_behavioral">Behavioral</string>
+    <string name="feature_interview_type_android_description">Lifecycle, Compose, architecture, offline work and performance.</string>
+    <string name="feature_interview_type_kotlin_description">Null safety, coroutines and Flow, language design and APIs.</string>
+    <string name="feature_interview_type_java_description">Core Java, concurrency, the JVM and backend design.</string>
+    <string name="feature_interview_type_general_description">Testing, debugging, system design and engineering practice.</string>
+    <string name="feature_interview_type_behavioral_description">Real situations from your work: impact, conflict, ownership and growth.</string>
+    <string name="feature_interview_level_junior">Junior</string>
+    <string name="feature_interview_level_mid">Mid-level</string>
+    <string name="feature_interview_level_senior">Senior</string>
+
+    <!-- Home -->
+    <string name="feature_interview_setup_title">Start a mock interview</string>
+    <plurals name="feature_interview_setup_message">
+        <item quantity="one">%1$d question. Your answer gets a score, strengths, things to improve and a stronger sample answer.</item>
+        <item quantity="other">%1$d questions, one at a time. Each answer gets a score, strengths, things to improve and a stronger sample answer.</item>
+    </plurals>
+    <string name="feature_interview_track">Track</string>
+    <string name="feature_interview_level">Level</string>
+    <string name="feature_interview_start">Start interview</string>
+    <string name="feature_interview_start_failed">Couldn\'t start the interview</string>
+    <string name="feature_interview_try_again">Try again</string>
+    <string name="feature_interview_progress">Your progress</string>
+    <plurals name="feature_interview_completed">
+        <item quantity="one">%1$d interview completed</item>
+        <item quantity="other">%1$d interviews completed</item>
+    </plurals>
+    <string name="feature_interview_week">Practice sessions this week: %1$d of %2$d</string>
+    <string name="feature_interview_trend">Recent interview scores: %1$s</string>
+    <string name="feature_interview_history">History</string>
+    <string name="feature_interview_session_title">%1$s · %2$s</string>
+    <string name="feature_interview_in_progress">Answered: %1$d/%2$d</string>
+    <string name="feature_interview_ended">Ended</string>
+
+    <!-- Session -->
+    <string name="feature_interview_question_number">Question %1$d of %2$d</string>
+    <string name="feature_interview_feedback">Feedback</string>
+    <string name="feature_interview_strengths">What worked</string>
+    <string name="feature_interview_weaknesses">To improve</string>
+    <string name="feature_interview_show_better">Show a stronger answer</string>
+    <string name="feature_interview_hide_better">Hide the stronger answer</string>
+    <string name="feature_interview_evaluating">Evaluating your answer…</string>
+    <string name="feature_interview_asking">Preparing the next question…</string>
+    <string name="feature_interview_finishing">Wrapping up…</string>
+    <string name="feature_interview_starting">Starting a new interview…</string>
+    <string name="feature_interview_answer_label">Your answer</string>
+    <string name="feature_interview_answer_placeholder">Answer as you would in a real interview</string>
+    <string name="feature_interview_send">Send answer</string>
+    <string name="feature_interview_next_question">Continue to the next question</string>
+    <string name="feature_interview_dismiss">Dismiss</string>
+    <string name="feature_interview_evaluation_failed">Your answer wasn\'t evaluated, so you can send it again. %1$s</string>
+    <string name="feature_interview_question_failed">Couldn\'t get the next question. %1$s</string>
+    <string name="feature_interview_too_long">Your answer is too long. Maximum characters: %1$d.</string>
+    <string name="feature_interview_end">End</string>
+    <string name="feature_interview_end_title">End this interview?</string>
+    <string name="feature_interview_end_message">Your score will be based on the answers you have given so far.</string>
+    <string name="feature_interview_complete">Interview complete</string>
+    <plurals name="feature_interview_summary">
+        <item quantity="one">You answered %1$d question with a score of %2$d.</item>
+        <item quantity="other">You answered %1$d questions with an average score of %2$d.</item>
+    </plurals>
+    <string name="feature_interview_summary_none">This interview ended before any answer was evaluated.</string>
+    <string name="feature_interview_disclaimer">Scores rate your answers in this practice session. They are not a prediction of how a real interview will go.</string>
+    <string name="feature_interview_again">Practice again</string>
+    <string name="feature_interview_back_to_practice">Back to interview practice</string>
+    <string name="feature_interview_delete">Delete interview</string>
+    <string name="feature_interview_delete_title">Delete this interview?</string>
+    <string name="feature_interview_delete_message">Its questions, answers and feedback will be removed from this device.</string>
+    <string name="feature_interview_not_found">Interview not found</string>
+    <string name="feature_interview_not_found_message">This interview may have been deleted.</string>
+    <string name="feature_interview_unexpected">Something went wrong on this device. Please try again.</string>
+    <string name="feature_interview_job_title">Preparing for</string>
+    <string name="feature_interview_job_clear">Practise generally</string>
+    <string name="feature_interview_job_focus">Focus: %1$s</string>
+    <string name="feature_interview_job_untitled">Saved job</string>
+    <string name="feature_interview_session_job">Tailored to %1$s</string>
+    <string name="feature_interview_voice">Answer by voice</string>
+    <string name="feature_interview_voice_prompt">Speak your answer</string>
+</resources>

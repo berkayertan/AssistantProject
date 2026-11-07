@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_coverletter_title">Cover letters</string>
+
+    <!-- Tones -->
+    <string name="feature_coverletter_tone_professional">Professional</string>
+    <string name="feature_coverletter_tone_confident">Confident</string>
+    <string name="feature_coverletter_tone_concise">Concise</string>
+    <string name="feature_coverletter_tone_enthusiastic">Enthusiastic</string>
+    <string name="feature_coverletter_tone_professional_description">Polished and measured. A safe choice for most applications.</string>
+    <string name="feature_coverletter_tone_confident_description">Direct and assertive, leading with your achievements.</string>
+    <string name="feature_coverletter_tone_concise_description">Three short paragraphs, for busy readers and online forms.</string>
+    <string name="feature_coverletter_tone_enthusiastic_description">Warm and energetic, showing why you want this role.</string>
+
+    <!-- List -->
+    <string name="feature_coverletter_new_title">Write a tailored letter</string>
+    <string name="feature_coverletter_new_message">Combine your CV with the company, position and job description, pick a tone, then edit, copy and save the result.</string>
+    <string name="feature_coverletter_new">New cover letter</string>
+    <string name="feature_coverletter_saved">Saved letters · %1$d</string>
+    <string name="feature_coverletter_none_saved">Letters you save appear here, so you can reuse and adapt them.</string>
+    <string name="feature_coverletter_position_at">%1$s at %2$s</string>
+    <string name="feature_coverletter_updated">Edited %1$s</string>
+
+    <!-- Editor -->
+    <string name="feature_coverletter_edit_title">Cover letter</string>
+    <string name="feature_coverletter_job_hint">Tell us about the job. A job description is optional but makes the letter more specific.</string>
+    <string name="feature_coverletter_need_cv">A letter is written from your CV. Import or paste your CV in My CV first.</string>
+    <string name="feature_coverletter_based_on">Based on</string>
+    <string name="feature_coverletter_company">Company</string>
+    <string name="feature_coverletter_position">Position</string>
+    <string name="feature_coverletter_description">Job description (optional)</string>
+    <string name="feature_coverletter_description_placeholder">Paste the posting to address its requirements</string>
+    <string name="feature_coverletter_tone">Tone</string>
+    <string name="feature_coverletter_generate">Generate letter</string>
+    <string name="feature_coverletter_regenerate">Generate again</string>
+    <string name="feature_coverletter_generating">Writing your letter…</string>
+    <string name="feature_coverletter_letter">Your letter</string>
+    <string name="feature_coverletter_letter_label">Letter</string>
+    <string name="feature_coverletter_review_hint">Read it through and make it yours before sending.</string>
+    <string name="feature_coverletter_copy">Copy</string>
+    <string name="feature_coverletter_copied">Copied to clipboard</string>
+    <string name="feature_coverletter_save">Save</string>
+    <string name="feature_coverletter_saved_state">Saved</string>
+    <string name="feature_coverletter_saved_message">Cover letter saved</string>
+    <string name="feature_coverletter_replace_title">Replace your letter?</string>
+    <string name="feature_coverletter_replace_message">Generating again replaces the text in the editor, including unsaved edits. Your saved letter only changes when you save.</string>
+    <string name="feature_coverletter_replace">Replace</string>
+    <string name="feature_coverletter_delete">Delete letter</string>
+    <string name="feature_coverletter_delete_title">Delete this letter?</string>
+    <string name="feature_coverletter_delete_message">It will be removed from this device.</string>
+    <string name="feature_coverletter_discard_title">Discard changes?</string>
+    <string name="feature_coverletter_discard_message">Your letter has unsaved changes.</string>
+    <string name="feature_coverletter_discard">Discard</string>
+    <string name="feature_coverletter_failed_title">Something went wrong</string>
+    <string name="feature_coverletter_resume_missing">The selected CV no longer exists. Choose another CV.</string>
+    <string name="feature_coverletter_save_failed">The letter couldn\'t be saved. Please try again.</string>
+    <string name="feature_coverletter_ok">OK</string>
+    <string name="feature_coverletter_unexpected">Something went wrong on this device. Please try again.</string>
+</resources>

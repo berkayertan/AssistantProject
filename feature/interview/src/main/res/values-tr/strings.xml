@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_interview_title">Mülakat pratiği</string>
+
+    <!-- Alanlar ve seviyeler -->
+    <string name="feature_interview_type_android">Android</string>
+    <string name="feature_interview_type_kotlin">Kotlin</string>
+    <string name="feature_interview_type_java">Java</string>
+    <string name="feature_interview_type_general">Yazılım mühendisliği</string>
+    <string name="feature_interview_type_behavioral">Davranışsal</string>
+    <string name="feature_interview_type_android_description">Yaşam döngüsü, Compose, mimari, çevrimdışı çalışma ve performans.</string>
+    <string name="feature_interview_type_kotlin_description">Null güvenliği, coroutine\'ler ve Flow, dil tasarımı ve API\'ler.</string>
+    <string name="feature_interview_type_java_description">Temel Java, eşzamanlılık, JVM ve backend tasarımı.</string>
+    <string name="feature_interview_type_general_description">Test, hata ayıklama, sistem tasarımı ve mühendislik pratikleri.</string>
+    <string name="feature_interview_type_behavioral_description">İş hayatından gerçek durumlar: etki, çatışma, sahiplenme ve gelişim.</string>
+    <string name="feature_interview_level_junior">Junior</string>
+    <string name="feature_interview_level_mid">Orta seviye</string>
+    <string name="feature_interview_level_senior">Senior</string>
+
+    <!-- Ana ekran -->
+    <string name="feature_interview_setup_title">Deneme mülakatı başlat</string>
+    <plurals name="feature_interview_setup_message">
+        <item quantity="one">%1$d soru. Cevabın için puan, güçlü yönler, geliştirilecek noktalar ve daha güçlü bir örnek cevap alırsın.</item>
+        <item quantity="other">Tek tek sorulan %1$d soru. Her cevabın için puan, güçlü yönler, geliştirilecek noktalar ve daha güçlü bir örnek cevap alırsın.</item>
+    </plurals>
+    <string name="feature_interview_track">Alan</string>
+    <string name="feature_interview_level">Seviye</string>
+    <string name="feature_interview_start">Mülakatı başlat</string>
+    <string name="feature_interview_start_failed">Mülakat başlatılamadı</string>
+    <string name="feature_interview_try_again">Tekrar dene</string>
+    <string name="feature_interview_progress">İlerlemen</string>
+    <plurals name="feature_interview_completed">
+        <item quantity="one">%1$d mülakat tamamlandı</item>
+        <item quantity="other">%1$d mülakat tamamlandı</item>
+    </plurals>
+    <string name="feature_interview_week">Bu haftaki pratik oturumları: %1$d / %2$d</string>
+    <string name="feature_interview_trend">Son mülakat puanları: %1$s</string>
+    <string name="feature_interview_history">Geçmiş</string>
+    <string name="feature_interview_session_title">%1$s · %2$s</string>
+    <string name="feature_interview_in_progress">Cevaplanan: %1$d/%2$d</string>
+    <string name="feature_interview_ended">Sona erdi</string>
+
+    <!-- Oturum -->
+    <string name="feature_interview_question_number">Soru %1$d / %2$d</string>
+    <string name="feature_interview_feedback">Geri bildirim</string>
+    <string name="feature_interview_strengths">İyi olanlar</string>
+    <string name="feature_interview_weaknesses">Geliştirilecekler</string>
+    <string name="feature_interview_show_better">Daha güçlü bir cevap göster</string>
+    <string name="feature_interview_hide_better">Daha güçlü cevabı gizle</string>
+    <string name="feature_interview_evaluating">Cevabın değerlendiriliyor…</string>
+    <string name="feature_interview_asking">Sonraki soru hazırlanıyor…</string>
+    <string name="feature_interview_finishing">Tamamlanıyor…</string>
+    <string name="feature_interview_starting">Yeni mülakat başlatılıyor…</string>
+    <string name="feature_interview_answer_label">Cevabın</string>
+    <string name="feature_interview_answer_placeholder">Gerçek bir mülakattaymış gibi cevap ver</string>
+    <string name="feature_interview_send">Cevabını gönder</string>
+    <string name="feature_interview_next_question">Sonraki soruya geç</string>
+    <string name="feature_interview_dismiss">Kapat</string>
+    <string name="feature_interview_evaluation_failed">Cevabın değerlendirilemedi, tekrar gönderebilirsin. %1$s</string>
+    <string name="feature_interview_question_failed">Sonraki soru alınamadı. %1$s</string>
+    <string name="feature_interview_too_long">Cevabın çok uzun. En fazla karakter sayısı: %1$d.</string>
+    <string name="feature_interview_end">Bitir</string>
+    <string name="feature_interview_end_title">Bu mülakat bitirilsin mi?</string>
+    <string name="feature_interview_end_message">Puanın, şimdiye kadar verdiğin cevaplara göre hesaplanacak.</string>
+    <string name="feature_interview_complete">Mülakat tamamlandı</string>
+    <plurals name="feature_interview_summary">
+        <item quantity="one">%1$d soruyu cevapladın, puanın: %2$d.</item>
+        <item quantity="other">%1$d soruyu cevapladın, ortalama puanın: %2$d.</item>
+    </plurals>
+    <string name="feature_interview_summary_none">Bu mülakat, hiçbir cevap değerlendirilmeden sona erdi.</string>
+    <string name="feature_interview_disclaimer">Puanlar, bu pratik oturumundaki cevaplarını değerlendirir. Gerçek bir mülakatın nasıl geçeceğine dair bir tahmin değildir.</string>
+    <string name="feature_interview_again">Tekrar pratik yap</string>
+    <string name="feature_interview_back_to_practice">Mülakat pratiğine dön</string>
+    <string name="feature_interview_delete">Mülakatı sil</string>
+    <string name="feature_interview_delete_title">Bu mülakat silinsin mi?</string>
+    <string name="feature_interview_delete_message">Soruları, cevapları ve geri bildirimleri bu cihazdan kaldırılacak.</string>
+    <string name="feature_interview_not_found">Mülakat bulunamadı</string>
+    <string name="feature_interview_not_found_message">Bu mülakat silinmiş olabilir.</string>
+    <string name="feature_interview_unexpected">Bu cihazda bir sorun oluştu. Lütfen tekrar dene.</string>
+    <string name="feature_interview_job_title">Hazırlandığın iş</string>
+    <string name="feature_interview_job_clear">Genel pratik yap</string>
+    <string name="feature_interview_job_focus">Odak: %1$s</string>
+    <string name="feature_interview_job_untitled">Kayıtlı iş</string>
+    <string name="feature_interview_session_job">Bu işe özel: %1$s</string>
+    <string name="feature_interview_voice">Sesli cevap ver</string>
+    <string name="feature_interview_voice_prompt">Cevabını söyle</string>
+</resources>

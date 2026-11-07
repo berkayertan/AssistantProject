@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_jobmatching_title">Jobs</string>
+    <string name="feature_jobmatching_prepare_title">Prepare for your next role</string>
+    <string name="feature_jobmatching_tool_interview">Practice an interview</string>
+    <string name="feature_jobmatching_tool_interview_description">Answer realistic questions and get scored feedback on each answer.</string>
+    <string name="feature_jobmatching_tool_cover_letter">Write a cover letter</string>
+    <string name="feature_jobmatching_tool_cover_letter_description">Draft a letter tailored to the company, role and tone you choose.</string>
+
+    <!-- Jobs tab -->
+    <string name="feature_jobmatching_start_title">Match your CV to a job</string>
+    <string name="feature_jobmatching_start_message">Paste a job posting to see how well your CV covers it, which skills and qualifications are missing, and what to prepare for the interview.</string>
+    <string name="feature_jobmatching_start_cta">Analyze a job posting</string>
+    <string name="feature_jobmatching_need_cv">Job matching compares a posting with your CV. Import or paste your CV first.</string>
+    <string name="feature_jobmatching_go_to_cv">Go to My CV</string>
+    <string name="feature_jobmatching_saved">Saved matches · %1$d</string>
+    <string name="feature_jobmatching_no_saved">Matches you save appear here, so you can come back to the gaps and interview topics later.</string>
+    <string name="feature_jobmatching_card_meta">%1$s · %2$s</string>
+
+    <!-- New match -->
+    <string name="feature_jobmatching_new_title">Match a job</string>
+    <string name="feature_jobmatching_new_hint">Paste the full job posting. The more of it you include, the more precise the comparison.</string>
+    <string name="feature_jobmatching_compare_with">Compare with</string>
+    <string name="feature_jobmatching_field_description">Job description</string>
+    <string name="feature_jobmatching_field_description_placeholder">Responsibilities, requirements, nice-to-haves…</string>
+    <plurals name="feature_jobmatching_characters">
+        <item quantity="one">%1$d character</item>
+        <item quantity="other">%1$d characters</item>
+    </plurals>
+    <plurals name="feature_jobmatching_description_too_short">
+        <item quantity="one">Add more of the posting: at least %1$d character</item>
+        <item quantity="other">Add more of the posting: at least %1$d characters</item>
+    </plurals>
+    <plurals name="feature_jobmatching_description_too_long">
+        <item quantity="one">The posting is too long: at most %1$d character</item>
+        <item quantity="other">The posting is too long: at most %1$d characters</item>
+    </plurals>
+    <string name="feature_jobmatching_use_sample">Use a sample job posting</string>
+    <string name="feature_jobmatching_optional_details">Job details (optional, read from the posting if left empty)</string>
+    <string name="feature_jobmatching_field_title">Job title</string>
+    <string name="feature_jobmatching_field_company">Company</string>
+    <string name="feature_jobmatching_field_location">Location</string>
+    <string name="feature_jobmatching_field_link">Link to the posting</string>
+    <string name="feature_jobmatching_privacy">Your CV and this posting are sent to the AI service for this analysis only. In demo mode nothing leaves your device.</string>
+    <string name="feature_jobmatching_analyze">Analyze match</string>
+    <string name="feature_jobmatching_analyzing">Comparing your CV with the posting…</string>
+    <string name="feature_jobmatching_analyzing_with">Using \"%1$s\"</string>
+    <string name="feature_jobmatching_failed_title">Couldn\'t analyze the match</string>
+    <string name="feature_jobmatching_resume_missing">The selected CV no longer exists. Choose another CV and try again.</string>
+    <string name="feature_jobmatching_save_failed_title">Couldn\'t save the match</string>
+    <string name="feature_jobmatching_save_failed">Something went wrong while saving. Please try again.</string>
+    <string name="feature_jobmatching_try_again">Try again</string>
+
+    <!-- Result -->
+    <string name="feature_jobmatching_result_title">Match result</string>
+    <string name="feature_jobmatching_detail_title">Job match</string>
+    <string name="feature_jobmatching_edit_posting">Edit posting</string>
+    <string name="feature_jobmatching_save">Save match</string>
+    <string name="feature_jobmatching_untitled_role">Untitled role</string>
+    <string name="feature_jobmatching_tone_match">%1$s match</string>
+    <string name="feature_jobmatching_compared_with">Compared with \"%1$s\" on %2$s</string>
+    <string name="feature_jobmatching_compared_deleted">Compared on %1$s with a CV that has since been deleted</string>
+    <string name="feature_jobmatching_disclaimer">This score shows how well your CV covers the posting. It is not a prediction of whether you will be hired.</string>
+    <string name="feature_jobmatching_why">Why this score</string>
+    <string name="feature_jobmatching_skills">Skills</string>
+    <string name="feature_jobmatching_matching_skills">On your CV · %1$d</string>
+    <string name="feature_jobmatching_missing_skills">Missing from your CV · %1$d</string>
+    <string name="feature_jobmatching_no_skills_detected">No specific skills were identified in this posting.</string>
+    <string name="feature_jobmatching_relevant_experience">Relevant experience</string>
+    <string name="feature_jobmatching_missing_qualifications">Missing qualifications</string>
+    <string name="feature_jobmatching_improvements">Recommended CV improvements</string>
+    <string name="feature_jobmatching_interview_topics">Interview topics to prepare</string>
+    <string name="feature_jobmatching_practice_interview">Practice an interview</string>
+    <string name="feature_jobmatching_posting">Job posting</string>
+    <string name="feature_jobmatching_show_more">Show more</string>
+    <string name="feature_jobmatching_show_less">Show less</string>
+    <string name="feature_jobmatching_open_posting">Open posting</string>
+    <string name="feature_jobmatching_delete">Delete match</string>
+    <string name="feature_jobmatching_delete_title">Delete this match?</string>
+    <string name="feature_jobmatching_delete_message">The saved job posting and its analysis will be removed from this device.</string>
+    <string name="feature_jobmatching_not_found_title">Match not found</string>
+    <string name="feature_jobmatching_not_found_message">This match may have been deleted.</string>
+    <string name="feature_jobmatching_write_cover_letter">Cover letter</string>
+    <string name="feature_jobmatching_practice_short">Practice</string>
+    <string name="feature_jobmatching_unexpected">Something went wrong on this device. Please try again.</string>
+    <string name="feature_jobmatching_delete_failed">Couldn\'t delete the match</string>
+    <string name="feature_jobmatching_ok">OK</string>
+    <string name="feature_jobmatching_track_application">Track this application</string>
+    <string name="feature_jobmatching_tracked">Tracked · %1$s</string>
+</resources>

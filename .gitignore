@@ -1,0 +1,36 @@
+# Gradle / Kotlin
+.gradle/
+build/
+.kotlin/
+
+# Android Studio / IntelliJ
+*.iml
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+/.idea/AndroidProjectSystem.xml
+/captures
+.externalNativeBuild
+.cxx
+
+# Local configuration and secrets. Never commit API keys or signing material.
+local.properties
+secrets.properties
+*.env
+.env*
+*.jks
+*.keystore
+keystore.properties
+/keystore/
+google-services.json
+
+# OS
+.DS_Store
+
+# Node (tools/ai-proxy)
+node_modules/

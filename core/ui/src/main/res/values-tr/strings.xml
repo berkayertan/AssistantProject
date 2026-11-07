@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_ui_status_interested">İlgileniyorum</string>
+    <string name="core_ui_status_applied">Başvuruldu</string>
+    <string name="core_ui_status_assessment">Değerlendirme</string>
+    <string name="core_ui_status_interview">Mülakat</string>
+    <string name="core_ui_status_offer">Teklif</string>
+    <string name="core_ui_status_rejected">Reddedildi</string>
+
+    <string name="core_ui_category_ats">ATS uyumluluğu</string>
+    <string name="core_ui_category_formatting">Biçimlendirme</string>
+    <string name="core_ui_category_keywords">Anahtar kelimeler</string>
+    <string name="core_ui_category_experience">Deneyim</string>
+    <string name="core_ui_category_skills">Becerilerin uygunluğu</string>
+
+    <string name="core_ui_skill_beginner">Başlangıç</string>
+    <string name="core_ui_skill_intermediate">Orta</string>
+    <string name="core_ui_skill_advanced">İleri</string>
+    <string name="core_ui_skill_expert">Uzman</string>
+
+    <string name="core_ui_error_required">Zorunlu</string>
+    <string name="core_ui_error_invalid_email">Geçerli bir e-posta adresi gir</string>
+    <string name="core_ui_error_invalid_url">Geçerli bir bağlantı gir, ör. https://company.com/jobs/123</string>
+    <string name="core_ui_error_end_before_start">Bitiş tarihi, başlangıç tarihinden önce</string>
+    <string name="core_ui_error_duplicate">Zaten listende var</string>
+    <string name="core_ui_error_too_long">Çok uzun</string>
+    <string name="core_ui_error_too_short">Çok kısa</string>
+
+    <string name="core_ui_present">Halen</string>
+    <string name="core_ui_remove">%1$s öğesini kaldır</string>
+    <string name="core_ui_field_job_title">Pozisyon *</string>
+    <string name="core_ui_field_company">Şirket *</string>
+    <string name="core_ui_field_location">Konum</string>
+    <string name="core_ui_field_current_role">Halen burada çalışıyorum</string>
+    <string name="core_ui_field_start">Başlangıç</string>
+    <string name="core_ui_field_end">Bitiş</string>
+    <string name="core_ui_field_description">Açıklama</string>
+    <string name="core_ui_field_description_placeholder">Neler yaptığın ve elde ettiğin sonuçlar</string>
+    <string name="core_ui_field_institution">Okul veya kurum *</string>
+    <string name="core_ui_field_degree">Derece</string>
+    <string name="core_ui_field_degree_placeholder">ör. Lisans, Yüksek lisans</string>
+    <string name="core_ui_field_study">Bölüm</string>
+    <string name="core_ui_field_skill">Beceri *</string>
+    <string name="core_ui_field_skill_placeholder">ör. Jetpack Compose</string>
+    <string name="core_ui_field_skill_level">Seviye (isteğe bağlı)</string>
+
+    <!-- CV incelemesi bulguları; CV analizi ekranı ve ana sayfa tarafından ortak kullanılır -->
+    <string name="core_ui_cv_severity_high">Yüksek öncelik</string>
+    <string name="core_ui_cv_severity_medium">Orta öncelik</string>
+    <string name="core_ui_cv_severity_low">Düşük öncelik</string>
+
+    <!-- Bulgular: başlık ve öneri -->
+    <string name="core_ui_cv_finding_missing_name">Adın bulunamadı</string>
+    <string name="core_ui_cv_advice_missing_name">Adını ve soyadını ilk satıra yaz; böylece işe alım uzmanları ve ATS sistemleri onu kolayca bulur.</string>
+    <string name="core_ui_cv_finding_missing_email">E-posta adresi yok</string>
+    <string name="core_ui_cv_advice_missing_email">En üstteki iletişim bilgilerine profesyonel bir e-posta adresi ekle.</string>
+    <string name="core_ui_cv_finding_missing_phone">Telefon numarası yok</string>
+    <string name="core_ui_cv_advice_missing_phone">Ülke koduyla birlikte bir telefon numarası ekle, ör. +90 555 010 2030.</string>
+    <string name="core_ui_cv_finding_missing_experience">İş deneyimi bulunamadı</string>
+    <string name="core_ui_cv_advice_missing_experience">\"Deneyim\" gibi bir başlık kullan ve her rol için ayrı bir kayıt ekle: pozisyon, şirket, tarihler ve başarılar.</string>
+    <string name="core_ui_cv_finding_missing_education">Eğitim bilgisi bulunamadı</string>
+    <string name="core_ui_cv_advice_missing_education">Diplomanı veya ilgili eğitimlerini \"Eğitim\" başlığı altına ekle.</string>
+    <string name="core_ui_cv_finding_missing_skills">Beceriler bölümü bulunamadı</string>
+    <string name="core_ui_cv_advice_missing_skills">Temel teknolojilerini \"Beceriler\" başlığı altında listele. ATS sistemleri bunları ilandaki gereksinimlerle eşleştirir.</string>
+    <plurals name="core_ui_cv_finding_too_short">
+        <item quantity="one">CV\'n çok kısa (%1$d kelime)</item>
+        <item quantity="other">CV\'n kısa (%1$d kelime)</item>
+    </plurals>
+    <string name="core_ui_cv_advice_too_short">Çoğu CV 400–800 kelimedir. Başarılarını ve çalışmalarının etkisini daha ayrıntılı anlat.</string>
+    <plurals name="core_ui_cv_finding_too_long">
+        <item quantity="one">CV\'n uzun (%1$d kelime)</item>
+        <item quantity="other">CV\'n uzun (%1$d kelime)</item>
+    </plurals>
+    <string name="core_ui_cv_advice_too_long">Bir ila iki sayfayı hedefle. Eski rolleri kısalt ve en ilgili başarılarını öne çıkar.</string>
+    <string name="core_ui_cv_finding_missing_summary">Profesyonel özet yok</string>
+    <string name="core_ui_cv_advice_missing_summary">Kim olduğunu, güçlü yönlerini ve hedeflediğin rolü anlatan iki üç cümleyle başla.</string>
+    <plurals name="core_ui_cv_finding_long_summary">
+        <item quantity="one">Uzun özet (%1$d kelime)</item>
+        <item quantity="other">Uzun özet (%1$d kelime)</item>
+    </plurals>
+    <string name="core_ui_cv_advice_long_summary">Özetin bir bakışta okunabilmesi için yaklaşık 80 kelimenin altında tut.</string>
+    <string name="core_ui_cv_finding_missing_dates">\"%1$s\" için tarih yok</string>
+    <string name="core_ui_cv_advice_missing_dates">Her role başlangıç ve bitiş tarihi (ay ve yıl) ekle.</string>
+    <string name="core_ui_cv_finding_dense">\"%1$s\" tek ve uzun bir paragraf</string>
+    <string name="core_ui_cv_advice_dense">Her biri tek bir başarıyı anlatan 3–5 madde işaretine böl.</string>
+    <string name="core_ui_cv_finding_low_keywords">Pozisyona özgü anahtar kelime az (%%%1$d karşılanıyor)</string>
+    <string name="core_ui_cv_advice_low_keywords">Anahtar kelime listesindeki teknolojilerden gerçekten kullandıklarını becerilerinde ve rol açıklamalarında belirt.</string>
+    <string name="core_ui_cv_finding_short_description">\"%1$s\" için yeterli ayrıntı yok</string>
+    <string name="core_ui_cv_advice_short_description">Neyi geliştirdiğini veya iyileştirdiğini, kullandığın teknolojileri ve sonucu anlat.</string>
+    <string name="core_ui_cv_finding_no_metrics">\"%1$s\" için ölçülebilir sonuç yok</string>
+    <string name="core_ui_cv_advice_no_metrics">Mümkün olduğunda etkiyi sayılarla göster: kullanıcı sayısı, performans artışı, kazanılan zaman, çökmesiz oturum oranı.</string>
+    <string name="core_ui_cv_finding_weak_opening">\"%1$s\" içinde edilgen ifadeler</string>
+    <string name="core_ui_cv_advice_weak_opening">Maddelere \"Sorumluydum\" veya \"Çalıştım\" yerine Yönettim, Geliştirdim ya da Azalttım gibi güçlü fiillerle başla.</string>
+    <plurals name="core_ui_cv_finding_few_skills">
+        <item quantity="one">Yalnızca %1$d beceri listelenmiş</item>
+        <item quantity="other">Yalnızca %1$d beceri listelenmiş</item>
+    </plurals>
+    <string name="core_ui_cv_finding_no_skills">Listelenmiş beceri yok</string>
+    <string name="core_ui_cv_advice_few_skills">Programlama dillerinden framework\'lere ve araçlara kadar en az 5 ilgili beceri listele.</string>
+    <string name="core_ui_cv_finding_skills_not_for_role">Becerilerin hedef rolünle eşleşmiyor</string>
+    <string name="core_ui_cv_advice_skills_not_for_role">Becerilerinden çok azı bu rol için tipik. Bildiğin temel teknolojileri ekle veya Profil\'den hedef rolünü güncelle.</string>
+    <string name="core_ui_cv_untitled_entry">bir kayıt</string>
+
+    <!-- Analizin kaynağı -->
+    <string name="core_ui_analysis_source_on_device">Hızlı kontrol · cihaz üzerinde</string>
+    <string name="core_ui_analysis_source_ai">Yapay zekâ incelemesi</string>
+    <string name="core_ui_analysis_source_demo_ai">Demo yapay zekâ · simülasyon</string>
+
+    <!-- Yapay zekâ isteği hataları -->
+    <string name="core_ui_ai_error_network">Yapay zekâ hizmetine ulaşılamıyor. Bağlantını kontrol edip tekrar dene.</string>
+    <string name="core_ui_ai_error_timeout">Yapay zekânın yanıt vermesi çok uzun sürdü. Lütfen tekrar dene.</string>
+    <string name="core_ui_ai_error_rate_limited">Şu anda çok fazla istek var. Biraz bekleyip tekrar dene.</string>
+    <string name="core_ui_ai_error_unavailable">Yapay zekâ hizmeti geçici olarak kullanılamıyor. Lütfen daha sonra tekrar dene.</string>
+    <string name="core_ui_ai_error_invalid_response">Yapay zekânın yanıtı okunamadı. Lütfen tekrar dene.</string>
+    <string name="core_ui_ai_error_rejected">Yapay zekâ hizmeti bu isteği reddetti.</string>
+    <string name="core_ui_demo_ai_badge">Demo yapay zekâ</string>
+    <string name="core_ui_demo_ai_note">Demo modu: Sonuçlar bir yapay zekâ modeli tarafından yazılmaz; uygulama tarafından kendi verilerinden simüle edilir.</string>
+    <!-- Dışa aktarılan CV (PDF) -->
+    <string name="core_ui_pdf_summary">Özet</string>
+    <string name="core_ui_pdf_experience">Deneyim</string>
+    <string name="core_ui_pdf_education">Eğitim</string>
+    <string name="core_ui_pdf_skills">Beceriler</string>
+    <string name="core_ui_pdf_projects">Projeler</string>
+    <string name="core_ui_pdf_certifications">Sertifikalar</string>
+    <string name="core_ui_pdf_languages">Diller</string>
+    <string name="core_ui_pdf_present">Halen</string>
+    <string name="core_ui_pdf_export">PDF olarak dışa aktar</string>
+    <string name="core_ui_pdf_saved">PDF kaydedildi</string>
+    <string name="core_ui_pdf_failed">PDF kaydedilemedi</string>
+</resources>

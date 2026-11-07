@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name" translatable="false">AI Career Assistant</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_cv">My CV</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_applications">Applications</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Reminders -->
+    <string name="reminder_channel_name">Reminders</string>
+    <string name="reminder_channel_description">Upcoming interviews, follow-ups and your weekly practice goal</string>
+    <string name="reminder_interview_today_title">Interview today: %1$s</string>
+    <string name="reminder_interview_tomorrow_title">Interview tomorrow: %1$s</string>
+    <string name="reminder_interview_text">%1$s on %2$s. A quick practice session now can help.</string>
+    <string name="reminder_follow_up_title">Follow up with %1$s?</string>
+    <string name="reminder_follow_up_text">It\'s been %1$d days since you applied for %2$s. A short, friendly follow-up is often welcome.</string>
+    <string name="reminder_practice_title">Keep your practice streak</string>
+    <string name="reminder_practice_text">You\'ve practised %1$d of %2$d times this week. One more interview takes about 10 minutes.</string>
+</resources>

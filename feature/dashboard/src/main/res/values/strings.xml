@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_dashboard_greeting_morning">Good morning,</string>
+    <string name="feature_dashboard_greeting_afternoon">Good afternoon,</string>
+    <string name="feature_dashboard_greeting_evening">Good evening,</string>
+    <string name="feature_dashboard_welcome">Welcome</string>
+    <string name="feature_dashboard_open_profile">Open profile</string>
+
+    <!-- CV score hero -->
+    <string name="feature_dashboard_cv_score_label">AI CV score</string>
+    <string name="feature_dashboard_cv_score_excellent">Your CV is in great shape. Keep it current as your experience grows.</string>
+    <string name="feature_dashboard_cv_score_good">A solid foundation. A few targeted improvements will make it stand out.</string>
+    <string name="feature_dashboard_cv_score_fair">Several sections need attention. Start with your focus area below.</string>
+    <string name="feature_dashboard_cv_score_needs_work">Your CV needs work before you apply. Follow the improvement plan.</string>
+    <string name="feature_dashboard_cv_focus_area">Focus area: %1$s · %2$d</string>
+    <string name="feature_dashboard_improve_cv">Improve CV</string>
+    <string name="feature_dashboard_cv_disclaimer">Reflects CV quality only, not your chances of being hired.</string>
+    <string name="feature_dashboard_cv_analyzed_today">Analyzed today</string>
+    <plurals name="feature_dashboard_cv_analyzed_days_ago">
+        <item quantity="one">Analyzed %d day ago</item>
+        <item quantity="other">Analyzed %d days ago</item>
+    </plurals>
+    <string name="feature_dashboard_no_cv_title">Get your AI CV score</string>
+    <string name="feature_dashboard_no_cv_message">Import your CV to see how it performs on ATS compatibility, keywords and formatting.</string>
+    <string name="feature_dashboard_analyze_cv_cta">Analyze my CV</string>
+
+    <!-- Stats -->
+    <string name="feature_dashboard_stat_applications">Applications</string>
+    <string name="feature_dashboard_stat_in_progress">In progress</string>
+    <string name="feature_dashboard_stat_avg_interview">Avg. practice</string>
+    <string name="feature_dashboard_stat_added_this_week">+%1$d this week</string>
+    <plurals name="feature_dashboard_stat_offers">
+        <item quantity="one">%d offer</item>
+        <item quantity="other">%d offers</item>
+    </plurals>
+    <plurals name="feature_dashboard_stat_sessions">
+        <item quantity="one">%d session</item>
+        <item quantity="other">%d sessions</item>
+    </plurals>
+    <string name="feature_dashboard_stat_no_value">–</string>
+
+    <!-- Quick actions -->
+    <string name="feature_dashboard_quick_actions">Quick actions</string>
+    <string name="feature_dashboard_action_analyze_cv">Analyze CV</string>
+    <string name="feature_dashboard_action_analyze_cv_subtitle">ATS, keywords and formatting review</string>
+    <string name="feature_dashboard_action_match_job">Match a job</string>
+    <string name="feature_dashboard_action_match_job_subtitle">Compare your CV with a posting</string>
+    <string name="feature_dashboard_action_interview">Practice interview</string>
+    <string name="feature_dashboard_action_interview_subtitle">One question at a time, with feedback</string>
+    <string name="feature_dashboard_action_cover_letter">Cover letter</string>
+    <string name="feature_dashboard_action_cover_letter_subtitle">Tailored to the role and company</string>
+
+    <!-- Job matches -->
+    <string name="feature_dashboard_recent_matches">Recent job matches</string>
+    <string name="feature_dashboard_see_all">See all</string>
+    <string name="feature_dashboard_match_label">match</string>
+    <string name="feature_dashboard_no_matches">No job matches yet. Paste a job description to see how well your CV fits.</string>
+
+    <!-- Recommendations -->
+    <string name="feature_dashboard_recommendations">Your next steps</string>
+    <string name="feature_dashboard_recommendations_disclaimer">Based on your latest CV review and job match. AI suggestions can be wrong, so check them before changing your CV.</string>
+
+    <!-- Interview progress -->
+    <string name="feature_dashboard_interview_title">Interview practice</string>
+    <plurals name="feature_dashboard_interview_weekly_goal">
+        <item quantity="one">%1$d of %2$d session this week</item>
+        <item quantity="other">%1$d of %2$d sessions this week</item>
+    </plurals>
+    <string name="feature_dashboard_interview_recent_scores">Recent session scores</string>
+    <string name="feature_dashboard_interview_trend_description">Recent interview practice scores: %1$s</string>
+    <string name="feature_dashboard_percent">%1$d%%</string>
+    <plurals name="feature_dashboard_interview_summary">
+        <item quantity="one">%1$d session completed · average %2$d</item>
+        <item quantity="other">%1$d sessions completed · average %2$d</item>
+    </plurals>
+    <string name="feature_dashboard_interview_empty">Practice a mock interview to start tracking your progress.</string>
+    <string name="feature_dashboard_interview_cta">Practice now</string>
+
+    <!-- Pipeline -->
+    <string name="feature_dashboard_pipeline_title">Application pipeline</string>
+    <string name="feature_dashboard_pipeline_description">Application pipeline: %1$s</string>
+    <string name="feature_dashboard_pipeline_empty">No applications tracked yet.</string>
+
+    <!-- Profile -->
+    <string name="feature_dashboard_profile_completion">Profile %1$d%% complete</string>
+    <string name="feature_dashboard_headline_location">%1$s · %2$s</string>
+    <string name="feature_dashboard_profile_completion_hint">A complete profile gives the AI better context for every analysis.</string>
+    <string name="feature_dashboard_untitled_role">Untitled role</string>
+    <string name="feature_dashboard_unknown_company">Company not specified</string>
+    <string name="feature_dashboard_job_at_company">%1$s at %2$s</string>
+    <string name="feature_dashboard_rec_ai_cv">From your AI CV review</string>
+    <string name="feature_dashboard_rec_tailor">Tailor your CV for %1$s</string>
+    <string name="feature_dashboard_rec_prepare">Prepare for %1$s</string>
+</resources>

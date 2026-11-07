@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_jobmatching_title">İşler</string>
+    <string name="feature_jobmatching_prepare_title">Bir sonraki rolüne hazırlan</string>
+    <string name="feature_jobmatching_tool_interview">Mülakat pratiği yap</string>
+    <string name="feature_jobmatching_tool_interview_description">Gerçekçi soruları cevapla, her cevabın için puanlı geri bildirim al.</string>
+    <string name="feature_jobmatching_tool_cover_letter">Ön yazı yaz</string>
+    <string name="feature_jobmatching_tool_cover_letter_description">Seçtiğin şirkete, role ve üsluba göre uyarlanmış bir ön yazı taslağı oluştur.</string>
+
+    <!-- İşler sekmesi -->
+    <string name="feature_jobmatching_start_title">CV\'ni bir iş ilanıyla eşleştir</string>
+    <string name="feature_jobmatching_start_message">CV\'nin ilanı ne kadar karşıladığını, hangi becerilerin ve niteliklerin eksik olduğunu ve mülakat için neye hazırlanman gerektiğini görmek için bir iş ilanı yapıştır.</string>
+    <string name="feature_jobmatching_start_cta">İş ilanı analiz et</string>
+    <string name="feature_jobmatching_need_cv">İş eşleşmesi, ilanı CV\'nle karşılaştırır. Önce CV\'ni içe aktar veya yapıştır.</string>
+    <string name="feature_jobmatching_go_to_cv">CV\'m sekmesine git</string>
+    <string name="feature_jobmatching_saved">Kaydedilen eşleşmeler · %1$d</string>
+    <string name="feature_jobmatching_no_saved">Kaydettiğin eşleşmeler burada görünür; böylece eksiklere ve mülakat konularına daha sonra geri dönebilirsin.</string>
+    <string name="feature_jobmatching_card_meta">%1$s · %2$s</string>
+
+    <!-- Yeni eşleşme -->
+    <string name="feature_jobmatching_new_title">İş eşleştir</string>
+    <string name="feature_jobmatching_new_hint">İş ilanının tamamını yapıştır. Ne kadarını eklersen karşılaştırma o kadar isabetli olur.</string>
+    <string name="feature_jobmatching_compare_with">Karşılaştırılacak CV</string>
+    <string name="feature_jobmatching_field_description">İlan metni</string>
+    <string name="feature_jobmatching_field_description_placeholder">Sorumluluklar, gereksinimler, tercih sebepleri…</string>
+    <plurals name="feature_jobmatching_characters">
+        <item quantity="one">%1$d karakter</item>
+        <item quantity="other">%1$d karakter</item>
+    </plurals>
+    <plurals name="feature_jobmatching_description_too_short">
+        <item quantity="one">İlandan daha fazla metin ekle: en az %1$d karakter</item>
+        <item quantity="other">İlandan daha fazla metin ekle: en az %1$d karakter</item>
+    </plurals>
+    <plurals name="feature_jobmatching_description_too_long">
+        <item quantity="one">İlan çok uzun: en fazla %1$d karakter</item>
+        <item quantity="other">İlan çok uzun: en fazla %1$d karakter</item>
+    </plurals>
+    <string name="feature_jobmatching_use_sample">Örnek bir iş ilanı kullan</string>
+    <string name="feature_jobmatching_optional_details">İş bilgileri (isteğe bağlı, boş bırakılırsa ilandan okunur)</string>
+    <string name="feature_jobmatching_field_title">Pozisyon adı</string>
+    <string name="feature_jobmatching_field_company">Şirket</string>
+    <string name="feature_jobmatching_field_location">Konum</string>
+    <string name="feature_jobmatching_field_link">İlan bağlantısı</string>
+    <string name="feature_jobmatching_privacy">CV\'n ve bu ilan yalnızca bu analiz için yapay zekâ hizmetine gönderilir. Demo modunda hiçbir veri cihazından çıkmaz.</string>
+    <string name="feature_jobmatching_analyze">Eşleşmeyi analiz et</string>
+    <string name="feature_jobmatching_analyzing">CV\'n ilanla karşılaştırılıyor…</string>
+    <string name="feature_jobmatching_analyzing_with">Kullanılan CV: \"%1$s\"</string>
+    <string name="feature_jobmatching_failed_title">Eşleşme analiz edilemedi</string>
+    <string name="feature_jobmatching_resume_missing">Seçilen CV artık mevcut değil. Başka bir CV seç ve tekrar dene.</string>
+    <string name="feature_jobmatching_save_failed_title">Eşleşme kaydedilemedi</string>
+    <string name="feature_jobmatching_save_failed">Kaydederken bir sorun oluştu. Lütfen tekrar dene.</string>
+    <string name="feature_jobmatching_try_again">Tekrar dene</string>
+
+    <!-- Sonuç -->
+    <string name="feature_jobmatching_result_title">Eşleşme sonucu</string>
+    <string name="feature_jobmatching_detail_title">İş eşleşmesi</string>
+    <string name="feature_jobmatching_edit_posting">İlanı düzenle</string>
+    <string name="feature_jobmatching_save">Eşleşmeyi kaydet</string>
+    <string name="feature_jobmatching_untitled_role">Adsız pozisyon</string>
+    <string name="feature_jobmatching_tone_match">Eşleşme: %1$s</string>
+    <string name="feature_jobmatching_compared_with">%2$s tarihinde \"%1$s\" ile karşılaştırıldı</string>
+    <string name="feature_jobmatching_compared_deleted">%1$s tarihinde, sonradan silinen bir CV ile karşılaştırıldı</string>
+    <string name="feature_jobmatching_disclaimer">Bu puan, CV\'nin ilanı ne kadar karşıladığını gösterir. İşe alınıp alınmayacağına dair bir tahmin değildir.</string>
+    <string name="feature_jobmatching_why">Bu puanın nedeni</string>
+    <string name="feature_jobmatching_skills">Beceriler</string>
+    <string name="feature_jobmatching_matching_skills">CV\'nde var · %1$d</string>
+    <string name="feature_jobmatching_missing_skills">CV\'nde eksik · %1$d</string>
+    <string name="feature_jobmatching_no_skills_detected">Bu ilanda belirli bir beceri tespit edilmedi.</string>
+    <string name="feature_jobmatching_relevant_experience">İlgili deneyim</string>
+    <string name="feature_jobmatching_missing_qualifications">Eksik nitelikler</string>
+    <string name="feature_jobmatching_improvements">Önerilen CV iyileştirmeleri</string>
+    <string name="feature_jobmatching_interview_topics">Hazırlanman gereken mülakat konuları</string>
+    <string name="feature_jobmatching_practice_interview">Mülakat pratiği yap</string>
+    <string name="feature_jobmatching_posting">İş ilanı</string>
+    <string name="feature_jobmatching_show_more">Daha fazla göster</string>
+    <string name="feature_jobmatching_show_less">Daha az göster</string>
+    <string name="feature_jobmatching_open_posting">İlanı aç</string>
+    <string name="feature_jobmatching_delete">Eşleşmeyi sil</string>
+    <string name="feature_jobmatching_delete_title">Bu eşleşme silinsin mi?</string>
+    <string name="feature_jobmatching_delete_message">Kaydedilen iş ilanı ve analizi bu cihazdan kaldırılacak.</string>
+    <string name="feature_jobmatching_not_found_title">Eşleşme bulunamadı</string>
+    <string name="feature_jobmatching_not_found_message">Bu eşleşme silinmiş olabilir.</string>
+    <string name="feature_jobmatching_write_cover_letter">Ön yazı</string>
+    <string name="feature_jobmatching_practice_short">Pratik yap</string>
+    <string name="feature_jobmatching_unexpected">Bu cihazda bir sorun oluştu. Lütfen tekrar dene.</string>
+    <string name="feature_jobmatching_delete_failed">Eşleşme silinemedi</string>
+    <string name="feature_jobmatching_ok">Tamam</string>
+    <string name="feature_jobmatching_track_application">Başvuruyu takibe al</string>
+    <string name="feature_jobmatching_tracked">Takipte · %1$s</string>
+</resources>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_applications_title">Applications</string>
+    <string name="feature_applications_empty_title">No applications tracked yet</string>
+    <string name="feature_applications_empty_message">Track every role from first interest to offer, with application and interview dates, notes, and statistics for your whole pipeline.</string>
+    <string name="feature_applications_add_first">Add your first application</string>
+    <string name="feature_applications_add">Add application</string>
+
+    <!-- List -->
+    <string name="feature_applications_pipeline_title">Your pipeline</string>
+    <plurals name="feature_applications_added_this_week">
+        <item quantity="one">%1$d added this week</item>
+        <item quantity="other">%1$d added this week</item>
+    </plurals>
+    <string name="feature_applications_metric_total">Total</string>
+    <string name="feature_applications_metric_in_progress">In progress</string>
+    <string name="feature_applications_metric_interviews">Interviews</string>
+    <string name="feature_applications_metric_offers">Offers</string>
+    <string name="feature_applications_next_interview">Next interview</string>
+    <string name="feature_applications_search">Search company, role or notes</string>
+    <string name="feature_applications_filter_all">All</string>
+    <string name="feature_applications_no_results_title">No matching applications</string>
+    <string name="feature_applications_no_results_message">Try a different search term or status filter.</string>
+    <string name="feature_applications_clear_filters">Clear filters</string>
+    <string name="feature_applications_applied_on">Applied %1$s</string>
+    <string name="feature_applications_interview_today">Interview today</string>
+    <string name="feature_applications_interview_tomorrow">Interview tomorrow</string>
+    <plurals name="feature_applications_interview_in_days">
+        <item quantity="one">Interview in %1$d day</item>
+        <item quantity="other">Interview in %1$d days</item>
+    </plurals>
+    <string name="feature_applications_interviewed_on">Interviewed %1$s</string>
+    <string name="feature_applications_timing_today">Today</string>
+    <string name="feature_applications_timing_tomorrow">Tomorrow</string>
+    <plurals name="feature_applications_timing_in_days">
+        <item quantity="one">In %1$d day</item>
+        <item quantity="other">In %1$d days</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="feature_applications_editor_add_title">New application</string>
+    <string name="feature_applications_editor_edit_title">Edit application</string>
+    <string name="feature_applications_field_company">Company *</string>
+    <string name="feature_applications_field_position">Position *</string>
+    <string name="feature_applications_field_location">Location</string>
+    <string name="feature_applications_field_url">Job posting link</string>
+    <string name="feature_applications_field_status">Status</string>
+    <string name="feature_applications_field_applied_date">Applied on</string>
+    <string name="feature_applications_field_interview_date">Interview on</string>
+    <string name="feature_applications_field_notes">Notes</string>
+    <string name="feature_applications_field_notes_placeholder">Contacts, salary range, next steps…</string>
+    <string name="feature_applications_delete">Delete application</string>
+    <string name="feature_applications_delete_title">Delete this application?</string>
+    <string name="feature_applications_delete_message">Its dates and notes will be removed. This can\'t be undone.</string>
+    <string name="feature_applications_discard_title">Discard changes?</string>
+    <string name="feature_applications_discard_message">Your edits to this application haven\'t been saved.</string>
+    <string name="feature_applications_save_failed">Couldn\'t save the application. Please try again.</string>
+    <string name="feature_applications_delete_failed">Couldn\'t delete the application. Please try again.</string>
+    <string name="feature_applications_not_found_title">Application not found</string>
+    <string name="feature_applications_not_found_message">It may have been deleted.</string>
+</resources>

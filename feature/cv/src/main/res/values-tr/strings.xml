@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_cv_title">CV\'m</string>
+
+    <!-- Liste -->
+    <string name="feature_cv_empty_title">Henüz CV içe aktarılmadı</string>
+    <string name="feature_cv_empty_message">CV\'ni PDF olarak içe aktar. Deneyimin, eğitimin ve becerilerin gözden geçirebilmen için cihazında çıkarılır; ardından ATS uyumluluğu, anahtar kelimeler ve biçimlendirme açısından kontrol edilir.</string>
+    <string name="feature_cv_empty_hint">En iyi sonucu metin tabanlı PDF\'ler (Word, Google Docs veya bir CV oluşturucudan dışa aktarılanlar) verir. Taranmış CV\'ler cihaz üzerindeki metin tanıma ile okunur.</string>
+    <string name="feature_cv_import_pdf">PDF içe aktar</string>
+    <string name="feature_cv_paste_text">Metin yapıştır</string>
+    <string name="feature_cv_try_sample">Örnek bir CV dene</string>
+    <string name="feature_cv_primary">Birincil</string>
+    <string name="feature_cv_not_analyzed">Kontrol edilmedi</string>
+    <string name="feature_cv_source_pasted">Yapıştırılan metin</string>
+    <string name="feature_cv_imported_on">%1$s tarihinde içe aktarıldı</string>
+    <string name="feature_cv_score_pill">%1$d · %2$s</string>
+    <string name="feature_cv_reading">CV\'n okunuyor…</string>
+    <string name="feature_cv_reading_detail">Metin cihazında çıkarılır. Hiçbir şey yüklenmez.</string>
+
+    <!-- İçe aktarma hataları -->
+    <string name="feature_cv_ocr_title">Bu tarama okunamadı</string>
+    <string name="feature_cv_ocr_message">%1$s içinde seçilebilir metin bulamadık ve cihaz üzerindeki metin tanıma (OCR) da taramayı okuyamadı. Bu durum bulanık fotoğraflarda, alışılmadık yazı tiplerinde veya el yazısında olur.\n\nCV\'ni Word, Google Docs veya CV oluşturucundan PDF olarak dışa aktarıp o dosyayı içe aktar ya da metni yapıştır.</string>
+    <string name="feature_cv_ocr_this_file">bu dosya</string>
+    <string name="feature_cv_password_title">Bu PDF parola korumalı</string>
+    <string name="feature_cv_password_message">Parolayı kaldır (örneğin yeni bir PDF olarak yazdırarak) ve tekrar içe aktar.</string>
+    <string name="feature_cv_too_large_title">Bu dosya çok büyük</string>
+    <string name="feature_cv_too_large_message">En fazla %1$d MB boyutundaki CV\'ler içe aktarılabilir. Daha küçük görsellerle yeniden dışa aktarmayı dene.</string>
+    <string name="feature_cv_unreadable_title">Bu dosya okunamadı</string>
+    <string name="feature_cv_unreadable_message">Dosya PDF olmayabilir ya da bozuk olabilir. CV\'ni yeniden PDF olarak dışa aktarmayı dene ya da metni yapıştır.</string>
+    <string name="feature_cv_too_little_text_title">Metin yeterli değil</string>
+    <plurals name="feature_cv_too_little_text_message">
+        <item quantity="one">CV\'nin tamamını yapıştır (en az %1$d karakter).</item>
+        <item quantity="other">CV\'nin tamamını yapıştır (en az %1$d karakter).</item>
+    </plurals>
+
+    <!-- Yapıştırma -->
+    <string name="feature_cv_paste_title">CV\'ni yapıştır</string>
+    <string name="feature_cv_paste_label">CV metni</string>
+    <string name="feature_cv_paste_placeholder">CV belgendeki her şeyi kopyalayıp buraya yapıştır.</string>
+    <string name="feature_cv_paste_hint">Deneyim, Eğitim ve Beceriler gibi bölüm başlıkları, uygulamanın her bölümü bulmasına yardımcı olur.</string>
+    <string name="feature_cv_paste_import">Metni içe aktar</string>
+    <plurals name="feature_cv_paste_count">
+        <item quantity="one">%1$d karakter</item>
+        <item quantity="other">%1$d karakter</item>
+    </plurals>
+
+    <!-- Ayrıntı -->
+    <string name="feature_cv_review_title">Çıkarılan bilgileri kontrol et</string>
+    <string name="feature_cv_review_message">CV düzenleri farklılık gösterdiğinden bazı alanlar eksik ya da yanlış yerde olabilir. Analize güvenmeden önce bunları gözden geçirip düzelt.</string>
+    <string name="feature_cv_review_action">Gözden geçir ve düzenle</string>
+    <string name="feature_cv_set_primary">Birincil yap</string>
+    <string name="feature_cv_primary_explanation">Analiz, iş eşleşmesi ve ön yazılar için kullanılır</string>
+    <string name="feature_cv_analysis_title">CV kontrolü</string>
+    <string name="feature_cv_analysis_cta_message">CV\'nin ATS\'ye ne kadar uygun olduğunu, hangi anahtar kelimelerin eksik olduğunu ve neleri geliştirebileceğini gör.</string>
+    <string name="feature_cv_analyze">CV\'mi kontrol et</string>
+    <string name="feature_cv_view_analysis">Sonuçları gör</string>
+    <string name="feature_cv_checked_on">%1$s tarihinde kontrol edildi</string>
+    <string name="feature_cv_section_contact">İletişim</string>
+    <string name="feature_cv_section_summary">Özet</string>
+    <string name="feature_cv_section_experience">Deneyim</string>
+    <string name="feature_cv_section_education">Eğitim</string>
+    <string name="feature_cv_section_skills">Beceriler</string>
+    <string name="feature_cv_section_projects">Projeler</string>
+    <string name="feature_cv_section_certifications">Sertifikalar</string>
+    <string name="feature_cv_section_languages">Diller</string>
+    <string name="feature_cv_field_name">Ad soyad</string>
+    <string name="feature_cv_field_email">E-posta</string>
+    <string name="feature_cv_field_phone">Telefon</string>
+    <string name="feature_cv_not_found">Bu CV\'de bulunamadı</string>
+    <string name="feature_cv_view_text">Çıkarılan metni gör</string>
+    <string name="feature_cv_extracted_text">Çıkarılan metin</string>
+    <string name="feature_cv_edit">CV\'yi düzenle</string>
+    <string name="feature_cv_delete">CV\'yi sil</string>
+    <string name="feature_cv_delete_title">Bu CV silinsin mi?</string>
+    <string name="feature_cv_delete_message">CV, çıkarılan bilgileri ve kontrol sonuçları kaldırılacak. Bu işlem geri alınamaz.</string>
+    <string name="feature_cv_not_found_title">CV bulunamadı</string>
+    <string name="feature_cv_not_found_message">Silinmiş olabilir.</string>
+
+    <!-- Düzenleyici -->
+    <string name="feature_cv_editor_title">CV\'yi düzenle</string>
+    <string name="feature_cv_editor_details">Ayrıntılar</string>
+    <string name="feature_cv_field_title">CV başlığı *</string>
+    <string name="feature_cv_field_title_placeholder">ör. Android CV 2026</string>
+    <string name="feature_cv_field_summary">Profesyonel özet</string>
+    <string name="feature_cv_add_experience">Deneyim ekle</string>
+    <string name="feature_cv_edit_experience">Deneyimi düzenle</string>
+    <string name="feature_cv_add_education">Eğitim ekle</string>
+    <string name="feature_cv_edit_education">Eğitimi düzenle</string>
+    <string name="feature_cv_add_skill">Beceri ekle</string>
+    <string name="feature_cv_add_project">Proje ekle</string>
+    <string name="feature_cv_add_certification">Sertifika ekle</string>
+    <string name="feature_cv_add_language">Dil ekle</string>
+    <string name="feature_cv_field_project">Proje</string>
+    <string name="feature_cv_field_certification">Sertifika</string>
+    <string name="feature_cv_field_language">Dil</string>
+    <string name="feature_cv_delete_entry">Kaydı sil</string>
+    <string name="feature_cv_none_yet">Henüz yok</string>
+    <string name="feature_cv_discard_title">Değişikliklerden vazgeçilsin mi?</string>
+    <string name="feature_cv_discard_message">Bu CV\'de yaptığın düzenlemeler kaydedilmedi.</string>
+    <string name="feature_cv_save_failed">Değişikliklerin kaydedilemedi. Lütfen tekrar dene.</string>
+
+    <!-- Analiz -->
+    <string name="feature_cv_analysis_screen_title">CV kontrolü</string>
+    <string name="feature_cv_analyzing">CV\'n inceleniyor…</string>
+    <string name="feature_cv_ai_summary">Genel değerlendirme</string>
+    <string name="feature_cv_strengths">Zaten iyi olanlar</string>
+    <string name="feature_cv_ai_fallback_title">Yapay zekâ incelemesi kullanılamıyor</string>
+    <string name="feature_cv_ai_fallback_message">Bunun yerine cihaz üzerindeki kontrol gösteriliyor. %1$s</string>
+    <string name="feature_cv_ai_retry">Yapay zekâ incelemesini tekrar dene</string>
+    <string name="feature_cv_target_role">Hedef pozisyon: %1$s</string>
+    <string name="feature_cv_target_role_hint">Hedef pozisyonunu Profil → Tercih edilen pozisyonlar bölümünden değiştirebilirsin.</string>
+    <string name="feature_cv_disclaimer">Bu puan, CV\'nin nasıl yazıldığını ve yapılandırıldığını yansıtır. İşe alınma şansına dair bir tahmin değildir.</string>
+    <string name="feature_cv_category_scores">Puan dağılımı</string>
+    <string name="feature_cv_top_recommendations">Önce bunları düzelt</string>
+    <string name="feature_cv_no_issues">Sorun bulunamadı</string>
+    <string name="feature_cv_keywords_found">Bulunan</string>
+    <string name="feature_cv_keywords_missing">Eksik</string>
+    <string name="feature_cv_keywords_explanation">%1$s iş ilanlarında sık geçen anahtar kelimeler. Yalnızca gerçekten deneyimin olanları ekle.</string>
+    <string name="feature_cv_rerun">Kontrolü tekrar çalıştır</string>
+    <string name="feature_cv_analysis_failed">Bu CV kontrol edilemedi. Lütfen tekrar dene.</string>
+    <string name="feature_cv_ocr_imported">Taranmış belgeden metin tanıma ile okundu. Bilgilerde hata olup olmadığını kontrol et.</string>
+</resources>

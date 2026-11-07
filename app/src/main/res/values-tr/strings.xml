@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_cv">CV\'m</string>
+    <string name="nav_jobs">İşler</string>
+    <string name="nav_applications">Başvurular</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Hatırlatıcılar -->
+    <string name="reminder_channel_name">Hatırlatıcılar</string>
+    <string name="reminder_channel_description">Yaklaşan mülakatlar, takip hatırlatmaları ve haftalık pratik hedefin</string>
+    <string name="reminder_interview_today_title">Bugün mülakatın var: %1$s</string>
+    <string name="reminder_interview_tomorrow_title">Yarın mülakatın var: %1$s</string>
+    <string name="reminder_interview_text">%1$s · %2$s. Şimdi kısa bir pratik yapmak işine yarayabilir.</string>
+    <string name="reminder_follow_up_title">%1$s için takip mesajı?</string>
+    <string name="reminder_follow_up_text">%2$s başvurunun üzerinden %1$d gün geçti. Kısa ve nazik bir takip mesajı genellikle iyi karşılanır.</string>
+    <string name="reminder_practice_title">Pratik serini sürdür</string>
+    <string name="reminder_practice_text">Bu hafta %2$d pratiğin %1$d tanesini yaptın. Bir mülakat daha yaklaşık 10 dakika sürer.</string>
+</resources>

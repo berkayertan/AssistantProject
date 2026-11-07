@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_ui_status_interested">Interested</string>
+    <string name="core_ui_status_applied">Applied</string>
+    <string name="core_ui_status_assessment">Assessment</string>
+    <string name="core_ui_status_interview">Interview</string>
+    <string name="core_ui_status_offer">Offer</string>
+    <string name="core_ui_status_rejected">Rejected</string>
+
+    <string name="core_ui_category_ats">ATS compatibility</string>
+    <string name="core_ui_category_formatting">Formatting</string>
+    <string name="core_ui_category_keywords">Keywords</string>
+    <string name="core_ui_category_experience">Experience</string>
+    <string name="core_ui_category_skills">Skills relevance</string>
+
+    <string name="core_ui_skill_beginner">Beginner</string>
+    <string name="core_ui_skill_intermediate">Intermediate</string>
+    <string name="core_ui_skill_advanced">Advanced</string>
+    <string name="core_ui_skill_expert">Expert</string>
+
+    <string name="core_ui_error_required">Required</string>
+    <string name="core_ui_error_invalid_email">Enter a valid email address</string>
+    <string name="core_ui_error_invalid_url">Enter a valid link, e.g. https://company.com/jobs/123</string>
+    <string name="core_ui_error_end_before_start">The end date is before the start date</string>
+    <string name="core_ui_error_duplicate">Already in your list</string>
+    <string name="core_ui_error_too_long">Too long</string>
+    <string name="core_ui_error_too_short">Too short</string>
+
+    <string name="core_ui_present">Present</string>
+    <string name="core_ui_remove">Remove %1$s</string>
+    <string name="core_ui_field_job_title">Job title *</string>
+    <string name="core_ui_field_company">Company *</string>
+    <string name="core_ui_field_location">Location</string>
+    <string name="core_ui_field_current_role">I currently work here</string>
+    <string name="core_ui_field_start">Start</string>
+    <string name="core_ui_field_end">End</string>
+    <string name="core_ui_field_description">Description</string>
+    <string name="core_ui_field_description_placeholder">What you did and the results you achieved</string>
+    <string name="core_ui_field_institution">School or institution *</string>
+    <string name="core_ui_field_degree">Degree</string>
+    <string name="core_ui_field_degree_placeholder">e.g. BSc, MSc</string>
+    <string name="core_ui_field_study">Field of study</string>
+    <string name="core_ui_field_skill">Skill *</string>
+    <string name="core_ui_field_skill_placeholder">e.g. Jetpack Compose</string>
+    <string name="core_ui_field_skill_level">Level (optional)</string>
+
+    <!-- CV review findings, shared by the CV analysis screen and the home screen -->
+    <string name="core_ui_cv_severity_high">High priority</string>
+    <string name="core_ui_cv_severity_medium">Medium priority</string>
+    <string name="core_ui_cv_severity_low">Low priority</string>
+
+    <!-- Findings: title and advice -->
+    <string name="core_ui_cv_finding_missing_name">Your name wasn\'t found</string>
+    <string name="core_ui_cv_advice_missing_name">Put your full name on the first line so recruiters and ATS parsers can find it.</string>
+    <string name="core_ui_cv_finding_missing_email">No email address</string>
+    <string name="core_ui_cv_advice_missing_email">Add a professional email address to the contact details at the top.</string>
+    <string name="core_ui_cv_finding_missing_phone">No phone number</string>
+    <string name="core_ui_cv_advice_missing_phone">Add a phone number with the country code, e.g. +90 555 010 2030.</string>
+    <string name="core_ui_cv_finding_missing_experience">No work experience found</string>
+    <string name="core_ui_cv_advice_missing_experience">Use a heading such as \"Experience\" with one entry per role: title, company, dates and achievements.</string>
+    <string name="core_ui_cv_finding_missing_education">No education found</string>
+    <string name="core_ui_cv_advice_missing_education">Add your degree or relevant training under an \"Education\" heading.</string>
+    <string name="core_ui_cv_finding_missing_skills">No skills section found</string>
+    <string name="core_ui_cv_advice_missing_skills">List your key technologies under a \"Skills\" heading. ATS systems match them against job requirements.</string>
+    <plurals name="core_ui_cv_finding_too_short">
+        <item quantity="one">Your CV is very short (%1$d word)</item>
+        <item quantity="other">Your CV is short (%1$d words)</item>
+    </plurals>
+    <string name="core_ui_cv_advice_too_short">Most CVs are 400–800 words. Expand on your achievements and the impact of your work.</string>
+    <plurals name="core_ui_cv_finding_too_long">
+        <item quantity="one">Your CV is long (%1$d word)</item>
+        <item quantity="other">Your CV is long (%1$d words)</item>
+    </plurals>
+    <string name="core_ui_cv_advice_too_long">Aim for one to two pages. Trim older roles and keep the most relevant achievements.</string>
+    <string name="core_ui_cv_finding_missing_summary">No professional summary</string>
+    <string name="core_ui_cv_advice_missing_summary">Open with two or three sentences on who you are, your strengths and the role you want.</string>
+    <plurals name="core_ui_cv_finding_long_summary">
+        <item quantity="one">Long summary (%1$d word)</item>
+        <item quantity="other">Long summary (%1$d words)</item>
+    </plurals>
+    <string name="core_ui_cv_advice_long_summary">Keep the summary under about 80 words so it can be read at a glance.</string>
+    <string name="core_ui_cv_finding_missing_dates">No dates for \"%1$s\"</string>
+    <string name="core_ui_cv_advice_missing_dates">Add a start and end date (month and year) to every role.</string>
+    <string name="core_ui_cv_finding_dense">\"%1$s\" is one long paragraph</string>
+    <string name="core_ui_cv_advice_dense">Break it into 3–5 bullet points with one achievement each.</string>
+    <string name="core_ui_cv_finding_low_keywords">Few role keywords (%1$d%% covered)</string>
+    <string name="core_ui_cv_advice_low_keywords">Mention the technologies from the keyword list that you have actually used, in your skills and role descriptions.</string>
+    <string name="core_ui_cv_finding_short_description">Little detail for \"%1$s\"</string>
+    <string name="core_ui_cv_advice_short_description">Describe what you built or improved, the technologies you used and the result.</string>
+    <string name="core_ui_cv_finding_no_metrics">No measurable results for \"%1$s\"</string>
+    <string name="core_ui_cv_advice_no_metrics">Quantify impact where you can: users, performance gains, time saved, crash-free rate.</string>
+    <string name="core_ui_cv_finding_weak_opening">Passive wording in \"%1$s\"</string>
+    <string name="core_ui_cv_advice_weak_opening">Start bullets with strong verbs like Led, Built or Reduced instead of \"Responsible for\" or \"Worked on\".</string>
+    <plurals name="core_ui_cv_finding_few_skills">
+        <item quantity="one">Only %1$d skill listed</item>
+        <item quantity="other">Only %1$d skills listed</item>
+    </plurals>
+    <string name="core_ui_cv_finding_no_skills">No skills listed</string>
+    <string name="core_ui_cv_advice_few_skills">List at least 5 relevant skills, from languages and frameworks to tools.</string>
+    <string name="core_ui_cv_finding_skills_not_for_role">Skills don\'t match your target role</string>
+    <string name="core_ui_cv_advice_skills_not_for_role">Few of your skills are typical for this role. Add the core technologies you know, or update your target role in Profile.</string>
+    <string name="core_ui_cv_untitled_entry">an entry</string>
+
+    <!-- Where an analysis came from -->
+    <string name="core_ui_analysis_source_on_device">Quick check · on device</string>
+    <string name="core_ui_analysis_source_ai">AI review</string>
+    <string name="core_ui_analysis_source_demo_ai">Demo AI · simulated</string>
+
+    <!-- AI request failures -->
+    <string name="core_ui_ai_error_network">The AI service can\'t be reached. Check your connection and try again.</string>
+    <string name="core_ui_ai_error_timeout">The AI took too long to answer. Please try again.</string>
+    <string name="core_ui_ai_error_rate_limited">Too many requests right now. Wait a moment and try again.</string>
+    <string name="core_ui_ai_error_unavailable">The AI service is temporarily unavailable. Please try again later.</string>
+    <string name="core_ui_ai_error_invalid_response">The AI\'s answer couldn\'t be read. Please try again.</string>
+    <string name="core_ui_ai_error_rejected">The AI service declined this request.</string>
+    <string name="core_ui_demo_ai_badge">Demo AI</string>
+    <string name="core_ui_demo_ai_note">Demo mode: results are simulated by the app from your own data, not written by an AI model.</string>
+    <!-- Exported CV (PDF) -->
+    <string name="core_ui_pdf_summary">Summary</string>
+    <string name="core_ui_pdf_experience">Experience</string>
+    <string name="core_ui_pdf_education">Education</string>
+    <string name="core_ui_pdf_skills">Skills</string>
+    <string name="core_ui_pdf_projects">Projects</string>
+    <string name="core_ui_pdf_certifications">Certifications</string>
+    <string name="core_ui_pdf_languages">Languages</string>
+    <string name="core_ui_pdf_present">Present</string>
+    <string name="core_ui_pdf_export">Export as PDF</string>
+    <string name="core_ui_pdf_saved">PDF saved</string>
+    <string name="core_ui_pdf_failed">The PDF couldn\'t be saved</string>
+</resources>

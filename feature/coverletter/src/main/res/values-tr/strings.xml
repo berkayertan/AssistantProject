@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_coverletter_title">Ön yazılar</string>
+
+    <!-- Üsluplar -->
+    <string name="feature_coverletter_tone_professional">Profesyonel</string>
+    <string name="feature_coverletter_tone_confident">Kendinden emin</string>
+    <string name="feature_coverletter_tone_concise">Kısa ve öz</string>
+    <string name="feature_coverletter_tone_enthusiastic">Hevesli</string>
+    <string name="feature_coverletter_tone_professional_description">Özenli ve ölçülü. Çoğu başvuru için güvenli bir seçim.</string>
+    <string name="feature_coverletter_tone_confident_description">Doğrudan ve iddialı, başarılarını öne çıkarır.</string>
+    <string name="feature_coverletter_tone_concise_description">Üç kısa paragraf; yoğun okuyucular ve çevrimiçi formlar için.</string>
+    <string name="feature_coverletter_tone_enthusiastic_description">Sıcak ve enerjik, bu rolü neden istediğini gösterir.</string>
+
+    <!-- Liste -->
+    <string name="feature_coverletter_new_title">Sana özel bir ön yazı yaz</string>
+    <string name="feature_coverletter_new_message">CV\'ni şirket, pozisyon ve ilan metniyle birleştir, bir üslup seç; ardından sonucu düzenle, kopyala ve kaydet.</string>
+    <string name="feature_coverletter_new">Yeni ön yazı</string>
+    <string name="feature_coverletter_saved">Kaydedilen ön yazılar · %1$d</string>
+    <string name="feature_coverletter_none_saved">Kaydettiğin ön yazılar burada görünür; böylece onları yeniden kullanabilir ve uyarlayabilirsin.</string>
+    <string name="feature_coverletter_position_at">%2$s · %1$s</string>
+    <string name="feature_coverletter_updated">Düzenlenme: %1$s</string>
+
+    <!-- Düzenleyici -->
+    <string name="feature_coverletter_edit_title">Ön yazı</string>
+    <string name="feature_coverletter_job_hint">İş hakkında bilgi ver. İlan metni isteğe bağlıdır ama ön yazıyı daha isabetli kılar.</string>
+    <string name="feature_coverletter_need_cv">Ön yazı, CV\'ne göre yazılır. Önce CV\'m bölümünde CV\'ni içe aktar veya yapıştır.</string>
+    <string name="feature_coverletter_based_on">Kullanılan CV</string>
+    <string name="feature_coverletter_company">Şirket</string>
+    <string name="feature_coverletter_position">Pozisyon</string>
+    <string name="feature_coverletter_description">İlan metni (isteğe bağlı)</string>
+    <string name="feature_coverletter_description_placeholder">Gereksinimlerine değinmek için ilanı yapıştır</string>
+    <string name="feature_coverletter_tone">Üslup</string>
+    <string name="feature_coverletter_generate">Ön yazı oluştur</string>
+    <string name="feature_coverletter_regenerate">Yeniden oluştur</string>
+    <string name="feature_coverletter_generating">Ön yazın yazılıyor…</string>
+    <string name="feature_coverletter_letter">Ön yazın</string>
+    <string name="feature_coverletter_letter_label">Ön yazı</string>
+    <string name="feature_coverletter_review_hint">Göndermeden önce baştan sona oku ve kendine göre düzenle.</string>
+    <string name="feature_coverletter_copy">Kopyala</string>
+    <string name="feature_coverletter_copied">Panoya kopyalandı</string>
+    <string name="feature_coverletter_save">Kaydet</string>
+    <string name="feature_coverletter_saved_state">Kaydedildi</string>
+    <string name="feature_coverletter_saved_message">Ön yazı kaydedildi</string>
+    <string name="feature_coverletter_replace_title">Ön yazın değiştirilsin mi?</string>
+    <string name="feature_coverletter_replace_message">Yeniden oluşturmak, kaydedilmemiş düzenlemeler dahil düzenleyicideki metnin yerini alır. Kayıtlı ön yazın ancak kaydettiğinde değişir.</string>
+    <string name="feature_coverletter_replace">Değiştir</string>
+    <string name="feature_coverletter_delete">Ön yazıyı sil</string>
+    <string name="feature_coverletter_delete_title">Bu ön yazı silinsin mi?</string>
+    <string name="feature_coverletter_delete_message">Bu cihazdan kaldırılacak.</string>
+    <string name="feature_coverletter_discard_title">Değişiklikler silinsin mi?</string>
+    <string name="feature_coverletter_discard_message">Ön yazında kaydedilmemiş değişiklikler var.</string>
+    <string name="feature_coverletter_discard">Değişiklikleri sil</string>
+    <string name="feature_coverletter_failed_title">Bir sorun oluştu</string>
+    <string name="feature_coverletter_resume_missing">Seçilen CV artık mevcut değil. Başka bir CV seç.</string>
+    <string name="feature_coverletter_save_failed">Ön yazı kaydedilemedi. Lütfen tekrar dene.</string>
+    <string name="feature_coverletter_ok">Tamam</string>
+    <string name="feature_coverletter_unexpected">Bu cihazda bir sorun oluştu. Lütfen tekrar dene.</string>
+</resources>

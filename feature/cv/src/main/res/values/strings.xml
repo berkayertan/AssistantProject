@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_cv_title">My CV</string>
+
+    <!-- List -->
+    <string name="feature_cv_empty_title">No CV imported yet</string>
+    <string name="feature_cv_empty_message">Import your CV as a PDF. Your experience, education and skills are extracted on your device for you to review, then checked for ATS compatibility, keywords and formatting.</string>
+    <string name="feature_cv_empty_hint">Text-based PDFs (exported from Word, Google Docs or a CV builder) work best. Scanned CVs are read with on-device text recognition.</string>
+    <string name="feature_cv_import_pdf">Import PDF</string>
+    <string name="feature_cv_paste_text">Paste text</string>
+    <string name="feature_cv_try_sample">Try a sample CV</string>
+    <string name="feature_cv_primary">Primary</string>
+    <string name="feature_cv_not_analyzed">Not checked</string>
+    <string name="feature_cv_source_pasted">Pasted text</string>
+    <string name="feature_cv_imported_on">Imported %1$s</string>
+    <string name="feature_cv_score_pill">%1$d · %2$s</string>
+    <string name="feature_cv_reading">Reading your CV…</string>
+    <string name="feature_cv_reading_detail">Text is extracted on your device. Nothing is uploaded.</string>
+
+    <!-- Import failures -->
+    <string name="feature_cv_ocr_title">This scan couldn\'t be read</string>
+    <string name="feature_cv_ocr_message">We couldn\'t find selectable text in %1$s, and on-device text recognition (OCR) couldn\'t read the scan either. This happens with blurry photos, unusual fonts or handwriting.\n\nExport your CV as a PDF from Word, Google Docs or your CV builder and import that, or paste the text instead.</string>
+    <string name="feature_cv_ocr_this_file">this file</string>
+    <string name="feature_cv_password_title">This PDF is password-protected</string>
+    <string name="feature_cv_password_message">Remove the password (for example by printing it to a new PDF) and import it again.</string>
+    <string name="feature_cv_too_large_title">This file is too large</string>
+    <string name="feature_cv_too_large_message">CVs up to %1$d MB can be imported. Try exporting it again with smaller images.</string>
+    <string name="feature_cv_unreadable_title">Couldn\'t read this file</string>
+    <string name="feature_cv_unreadable_message">It may not be a PDF, or it may be damaged. Try exporting your CV as a PDF again, or paste the text instead.</string>
+    <string name="feature_cv_too_little_text_title">That\'s not enough text</string>
+    <plurals name="feature_cv_too_little_text_message">
+        <item quantity="one">Paste your whole CV, at least %1$d character.</item>
+        <item quantity="other">Paste your whole CV, at least %1$d characters.</item>
+    </plurals>
+
+    <!-- Paste -->
+    <string name="feature_cv_paste_title">Paste your CV</string>
+    <string name="feature_cv_paste_label">CV text</string>
+    <string name="feature_cv_paste_placeholder">Copy everything from your CV document and paste it here.</string>
+    <string name="feature_cv_paste_hint">Section headings like Experience, Education and Skills help the app find each part.</string>
+    <string name="feature_cv_paste_import">Import text</string>
+    <plurals name="feature_cv_paste_count">
+        <item quantity="one">%1$d character</item>
+        <item quantity="other">%1$d characters</item>
+    </plurals>
+
+    <!-- Detail -->
+    <string name="feature_cv_review_title">Check the extracted details</string>
+    <string name="feature_cv_review_message">CV layouts vary, so some fields may be missing or in the wrong place. Review and correct them before relying on the analysis.</string>
+    <string name="feature_cv_review_action">Review and edit</string>
+    <string name="feature_cv_set_primary">Set as primary</string>
+    <string name="feature_cv_primary_explanation">Used for analysis, job matching and cover letters</string>
+    <string name="feature_cv_analysis_title">CV check</string>
+    <string name="feature_cv_analysis_cta_message">See how ATS-friendly your CV is, which keywords it misses and what to improve.</string>
+    <string name="feature_cv_analyze">Check my CV</string>
+    <string name="feature_cv_view_analysis">View results</string>
+    <string name="feature_cv_checked_on">Checked %1$s</string>
+    <string name="feature_cv_section_contact">Contact</string>
+    <string name="feature_cv_section_summary">Summary</string>
+    <string name="feature_cv_section_experience">Experience</string>
+    <string name="feature_cv_section_education">Education</string>
+    <string name="feature_cv_section_skills">Skills</string>
+    <string name="feature_cv_section_projects">Projects</string>
+    <string name="feature_cv_section_certifications">Certifications</string>
+    <string name="feature_cv_section_languages">Languages</string>
+    <string name="feature_cv_field_name">Name</string>
+    <string name="feature_cv_field_email">Email</string>
+    <string name="feature_cv_field_phone">Phone</string>
+    <string name="feature_cv_not_found">Not found in this CV</string>
+    <string name="feature_cv_view_text">View extracted text</string>
+    <string name="feature_cv_extracted_text">Extracted text</string>
+    <string name="feature_cv_edit">Edit CV</string>
+    <string name="feature_cv_delete">Delete CV</string>
+    <string name="feature_cv_delete_title">Delete this CV?</string>
+    <string name="feature_cv_delete_message">The CV, its extracted details and its check results will be removed. This can\'t be undone.</string>
+    <string name="feature_cv_not_found_title">CV not found</string>
+    <string name="feature_cv_not_found_message">It may have been deleted.</string>
+
+    <!-- Editor -->
+    <string name="feature_cv_editor_title">Edit CV</string>
+    <string name="feature_cv_editor_details">Details</string>
+    <string name="feature_cv_field_title">CV title *</string>
+    <string name="feature_cv_field_title_placeholder">e.g. Android CV 2026</string>
+    <string name="feature_cv_field_summary">Professional summary</string>
+    <string name="feature_cv_add_experience">Add experience</string>
+    <string name="feature_cv_edit_experience">Edit experience</string>
+    <string name="feature_cv_add_education">Add education</string>
+    <string name="feature_cv_edit_education">Edit education</string>
+    <string name="feature_cv_add_skill">Add skill</string>
+    <string name="feature_cv_add_project">Add project</string>
+    <string name="feature_cv_add_certification">Add certification</string>
+    <string name="feature_cv_add_language">Add language</string>
+    <string name="feature_cv_field_project">Project</string>
+    <string name="feature_cv_field_certification">Certification</string>
+    <string name="feature_cv_field_language">Language</string>
+    <string name="feature_cv_delete_entry">Delete entry</string>
+    <string name="feature_cv_none_yet">None yet</string>
+    <string name="feature_cv_discard_title">Discard changes?</string>
+    <string name="feature_cv_discard_message">Your edits to this CV haven\'t been saved.</string>
+    <string name="feature_cv_save_failed">Couldn\'t save your changes. Please try again.</string>
+
+    <!-- Analysis -->
+    <string name="feature_cv_analysis_screen_title">CV check</string>
+    <string name="feature_cv_analyzing">Reviewing your CV…</string>
+    <string name="feature_cv_ai_summary">Overall verdict</string>
+    <string name="feature_cv_strengths">What already works</string>
+    <string name="feature_cv_ai_fallback_title">AI review unavailable</string>
+    <string name="feature_cv_ai_fallback_message">Showing the on-device check instead. %1$s</string>
+    <string name="feature_cv_ai_retry">Try the AI review again</string>
+    <string name="feature_cv_target_role">Measured against: %1$s</string>
+    <string name="feature_cv_target_role_hint">Change your target role in Profile → Preferred positions.</string>
+    <string name="feature_cv_disclaimer">This score reflects how your CV is written and structured. It is not a prediction of your chances of being hired.</string>
+    <string name="feature_cv_category_scores">Score breakdown</string>
+    <string name="feature_cv_top_recommendations">Fix these first</string>
+    <string name="feature_cv_no_issues">No issues found</string>
+    <string name="feature_cv_keywords_found">Found</string>
+    <string name="feature_cv_keywords_missing">Missing</string>
+    <string name="feature_cv_keywords_explanation">Keywords common in %1$s job postings. Only add the ones you genuinely have experience with.</string>
+    <string name="feature_cv_rerun">Run the check again</string>
+    <string name="feature_cv_analysis_failed">Couldn\'t check this CV. Please try again.</string>
+    <string name="feature_cv_ocr_imported">Read from a scan with text recognition. Check the details for mistakes.</string>
+</resources>
